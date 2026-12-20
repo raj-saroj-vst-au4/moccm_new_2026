@@ -1,284 +1,533 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Motilal Oswal Centre for Capital Markets — IIT Bombay</title>
-  <meta name="description" content="A world-class centre of excellence in banking and financial markets research, education and training at IIT Bombay. Offering Ph.D., UG Minor, and ePGD programs in Financial Markets.">
-  <meta name="author" content="Motilal Oswal Centre for Capital Markets, IIT Bombay">
-  <meta name="theme-color" content="#0a1e37">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motilal Oswal Centre for Capital Markets — IIT Bombay</title><meta name="description" content="A world-class centre of excellence in banking and financial markets research, education and training at IIT Bombay. Offering Ph.D., UG Minor, and ePGD programs in Financial Markets.">
+<meta name="author" content="Motilal Oswal Centre for Capital Markets, IIT Bombay"><meta name="theme-color" content="#081a2e">
   <meta name="google-site-verification" content="xhNVTiyeJmGZ92s2W5EuXZKyBdo0M9zGKjEbPL3YoVQ">
-  <link rel="icon" type="image/png" href="motilal_images/web/favicon.png">
-  <link rel="apple-touch-icon" href="motilal_images/web/favicon.png">
-  <link rel="preload" href="assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/fonts/fonts.css?v=58d3d481">
-  <link rel="stylesheet" href="assets/site.css?v=d389a2be">
-  <link rel="stylesheet" href="assets/motion.css?v=bfb17003">
-  <script>
-    (function () {
-      var d = document.documentElement;
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]static\b/.test(location.search)) return;
-      // the intro is where this page begins: a reload starts at the top, not part-way through it
-      // (Back/Forward still returns to where the visitor was)
-      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-      d.classList.add('is-loading');
-      var finished = false, shown = 0, resolve;
-      var ready = new Promise(function (r) { resolve = r; });
-      function progress(p) { if (p > shown) { shown = p; d.style.setProperty('--load', p); } }
-      function done() {
-        if (finished) return;
-        finished = true;
-        progress(1);
-        d.classList.remove('is-loading');
-        d.classList.add('is-loaded');
-        resolve();
-      }
-      window.__loader = { ready: ready, progress: progress, done: done };
-      progress(0.12);
-      // module scripts run before DOMContentLoaded, so if the intro hasn't started by then it never will
-      document.addEventListener('DOMContentLoaded', function () {
-        progress(0.3);
-        if (!window.__introStarted) done();
-      });
-      setTimeout(done, 8000);
-    })();
-  </script>
-</head>
-<body class="page-index">
-<div class="loader" aria-hidden="true">
-  <svg class="loader-mark" viewBox="-30 30 980 600" focusable="false"><line class="e" style="--d:0" pathLength="1" x1="20" y1="600" x2="110" y2="470"/><line class="e" style="--d:1" pathLength="1" x1="20" y1="600" x2="210" y2="500"/><line class="e" style="--d:2" pathLength="1" x1="110" y1="470" x2="210" y2="500"/><line class="e" style="--d:3" pathLength="1" x1="110" y1="470" x2="235" y2="585"/><line class="e" style="--d:4" pathLength="1" x1="210" y1="500" x2="235" y2="585"/><line class="e" style="--d:5" pathLength="1" x1="210" y1="500" x2="320" y2="380"/><line class="e" style="--d:6" pathLength="1" x1="235" y1="585" x2="320" y2="380"/><line class="e" style="--d:7" pathLength="1" x1="320" y1="380" x2="380" y2="455"/><line class="e" style="--d:8" pathLength="1" x1="320" y1="380" x2="520" y2="350"/><line class="e" style="--d:9" pathLength="1" x1="380" y1="455" x2="470" y2="520"/><line class="e" style="--d:10" pathLength="1" x1="380" y1="455" x2="520" y2="350"/><line class="e" style="--d:11" pathLength="1" x1="470" y1="520" x2="520" y2="350"/><line class="e" style="--d:12" pathLength="1" x1="470" y1="520" x2="600" y2="410"/><line class="e" style="--d:13" pathLength="1" x1="520" y1="350" x2="600" y2="410"/><line class="e g" style="--d:14" pathLength="1" x1="520" y1="350" x2="640" y2="250"/><line class="e g" style="--d:15" pathLength="1" x1="600" y1="410" x2="640" y2="250"/><line class="e g" style="--d:16" pathLength="1" x1="600" y1="410" x2="730" y2="300"/><line class="e g" style="--d:17" pathLength="1" x1="640" y1="250" x2="730" y2="300"/><line class="e g" style="--d:18" pathLength="1" x1="640" y1="250" x2="760" y2="170"/><line class="e g" style="--d:19" pathLength="1" x1="730" y1="300" x2="880" y2="70"/><line class="e g" style="--d:20" pathLength="1" x1="730" y1="300" x2="905" y2="215"/><line class="e g" style="--d:21" pathLength="1" x1="760" y1="170" x2="880" y2="70"/><line class="e g" style="--d:22" pathLength="1" x1="760" y1="170" x2="905" y2="215"/><line class="e g" style="--d:23" pathLength="1" x1="880" y1="70" x2="905" y2="215"/><line class="e g" style="--d:24" pathLength="1" x1="600" y1="410" x2="880" y2="70"/><circle class="n" style="--d:1" cx="20" cy="600" r="18"/><circle class="n" style="--d:1" cx="110" cy="470" r="20"/><circle class="n" style="--d:2" cx="210" cy="500" r="18"/><circle class="n" style="--d:4" cx="235" cy="585" r="20"/><circle class="n" style="--d:6" cx="320" cy="380" r="22"/><circle class="n" style="--d:8" cx="380" cy="455" r="20"/><circle class="n" style="--d:10" cx="470" cy="520" r="20"/><circle class="n" style="--d:9" cx="520" cy="350" r="22"/><circle class="n" style="--d:13" cx="600" cy="410" r="20"/><circle class="n g" style="--d:15" cx="640" cy="250" r="22"/><circle class="n g" style="--d:17" cx="730" cy="300" r="20"/><circle class="n g" style="--d:19" cx="760" cy="170" r="22"/><circle class="n g" style="--d:20" cx="880" cy="70" r="31"/><circle class="n g" style="--d:21" cx="905" cy="215" r="24"/></svg>
-  <div class="loader-bar"><span></span></div>
-  <p class="loader-name">Motilal Oswal Centre for Capital Markets</p>
-</div>
+
+<link rel="icon" href="motilal_images/web/favicon.png">
+<link rel="stylesheet" href="assets/site.css?v=76d1fb0f">
+<link rel="stylesheet" href="assets/portal.css?v=d37024a2">
+<link rel="stylesheet" href="assets/moccm-v5.css?v=7404b970">
+<link rel="stylesheet" href="assets/moccm-v51.css?v=6676bc70">
+<link rel="stylesheet" href="assets/moccm-finish.css?v=a0a4e14dfc">
+<link rel="stylesheet" href="assets/moccm-nav-market.css?v=956ddb15">
+<script src="assets/moccm-market-fit.js?v=6ca67141" defer></script>
+</head><body class="page-index">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header is-dark">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Motilal Oswal Centre for Capital Markets, IIT Bombay — home">
-      <img class="iitb on-light" src="motilal_images/web/iitblogodark.png" alt="IIT Bombay" width="240" height="234">
-      <img class="iitb on-dark" src="motilal_images/web/iitblogo.png" alt="" width="240" height="234">
-      <span class="bar" aria-hidden="true"></span>
-      <img class="moccm on-light" src="motilal_images/web/moccm-logo.png" alt="Motilal Oswal Centre for Capital Markets" width="640" height="247">
-      <img class="moccm on-dark" src="motilal_images/web/moccm-logo-light.png" alt="" width="640" height="247">
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
-    <nav class="nav" id="site-nav" aria-label="Main">
-      <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
+<header class="site-header is-dark"><div class="wrap">
+<a class="brand" href="index.html" aria-label="MOCCM, IIT Bombay — home">
+<img class="iitb" src="motilal_images/web/iitblogo.png" alt="IIT Bombay" width="240" height="234">
+<span class="brand-divider" aria-hidden="true"></span>
+<img class="moccm" src="motilal_images/web/moccm-logo-light.png" alt="MOCCM" width="640" height="247">
+<span class="brand-fallback"><strong>MOCCM</strong><small>IIT BOMBAY</small></span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+<nav class="nav" id="site-nav" aria-label="Main"><ul>        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="ecosystem.html">Ecosystem</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="programs.html">Programs</a></li>
+        <li class="has-dropdown"><a href="people.html">People</a><button class="dropdown-trigger" type="button" aria-label="Toggle People submenu" aria-expanded="false" aria-controls="nav-people-menu"></button><ul class="dropdown-menu" id="nav-people-menu" hidden>
+<li><a href="people.html#faculty">Faculty</a></li>
+<li><a href="people.html#team">Staff</a></li>
+<li><a href="people.html#postdoctoral">Post Doctoral Researcher</a></li>
+<li class="has-dropdown"><a href="people.html#students">Students</a><button class="dropdown-trigger" type="button" aria-label="Toggle Students submenu" aria-expanded="false" aria-controls="nav-index-students"></button><ul class="dropdown-menu" id="nav-index-students" hidden>
+<li><a href="people.html#phd-students">PhD Students</a></li>
+</ul></li>
+</ul></li>
+        <li class="has-dropdown"><a href="research.html">Research</a><button class="dropdown-trigger" type="button" aria-label="Toggle Research submenu" aria-expanded="false" aria-controls="nav-research-menu"></button><ul class="dropdown-menu" id="nav-research-menu" hidden>
+<li><a href="research.html#publications">Publications</a></li>
+<li class="has-dropdown"><a href="research.html#projects">Projects</a><button class="dropdown-trigger" type="button" aria-label="Toggle Projects submenu" aria-expanded="false" aria-controls="nav-index-projects"></button><ul class="dropdown-menu" id="nav-index-projects" hidden>
+<li><a href="project-impact-investing.html">Explainable Indic Principles Based Impact Investing Framework</a></li>
+<li><a href="project-agentic-ai.html">Beyond Human Fund Managers: An Agentic AI Approach to Mutual Funds in India</a></li>
+</ul></li>
+<li><a href="student-proposals.html">Student research interests</a></li>
+<li><a href="market-pulse.html">Market Pulse</a></li>
+</ul></li>
+        <li class="has-dropdown"><a href="news-events.html">Events</a><button class="dropdown-trigger" type="button" aria-label="Toggle Events submenu" aria-expanded="false" aria-controls="nav-news-events-menu"></button><ul class="dropdown-menu" id="nav-news-events-menu" hidden>
+<li class="has-dropdown"><a href="news-events.html#upcoming-events">Upcoming Events</a><button class="dropdown-trigger" type="button" aria-label="Toggle Upcoming Events submenu" aria-expanded="false" aria-controls="nav-index-upcoming-events"></button><ul class="dropdown-menu" id="nav-index-upcoming-events" hidden>
+<li><a href="pensions-symposium-2027.html">Pensions Symposium</a></li>
+<li><a href="icfmcf-2027.html">ICFMCF 2027</a></li>
+</ul></li>
+<li class="has-dropdown"><a href="news-events.html#past-events">Past Events</a><button class="dropdown-trigger" type="button" aria-label="Toggle Past Events submenu" aria-expanded="false" aria-controls="nav-index-past-events"></button><ul class="dropdown-menu" id="nav-index-past-events" hidden>
+<li><a href="inaugural-macro-finance-forum.html">Macro-Finance Forum</a></li>
+<li><a href="phd-workshop-viral-acharya.html">PhD workshop with Dr. Viral Acharya</a></li>
+<li><a href="black-box-signal-hunt.html">Black box signal hunt 2026</a></li>
+<li><a href="finnext-2026.html">FinNext 2026</a></li>
+<li><a href="viral-acharya-masterclass.html">Masterclass with Dr. Viral Acharya</a></li>
+</ul></li>
+</ul></li>
+        <li class="has-dropdown"><a href="programs.html">Programs</a><button class="dropdown-trigger" type="button" aria-label="Toggle Programs submenu" aria-expanded="false" aria-controls="nav-programs-menu"></button><ul class="dropdown-menu" id="nav-programs-menu" hidden>
+<li><a href="programs.html#ug-minor">UG Minor</a></li>
+<li><a href="programs.html#epgd">ePGD</a></li>
+<li><a href="programs.html#phd">PhD</a></li>
+<li><a href="programs.html#certificates">Certificate Programs</a></li>
+<li><a href="programs.html#labs">The Labs</a></li>
+</ul></li>
         <li><a href="careers.html">Careers</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+        <li><a href="contact.html">Contact</a></li></ul></nav>
+</div></header>
+<div class="site-context"><div class="wrap"><span>Motilal Oswal Centre for Capital Markets</span><a href="contact.html">IIT Bombay · Mumbai <span aria-hidden="true">↗</span></a></div></div>
+
 <main id="main">
+<section class="moccm-market-fix" aria-label="Market Pulse"><style>
+.moccm-market-fix{background:#102a43;color:#fff;padding:15px 0 17px;border-bottom:1px solid #37546a;font-family:system-ui,sans-serif;line-height:1.4}
+.moccm-market-fix .mm-wrap{width:min(94%,1320px);margin:auto}
+.moccm-market-fix .mm-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin-bottom:11px}
+.moccm-market-fix .mm-head strong{font-size:14px;letter-spacing:.12em;color:#f5d398}
+.moccm-market-fix .mm-head span,.moccm-market-fix .mm-note{font-size:12px;color:#d0e0e9}
+.moccm-market-fix a{color:#e0eff7;text-decoration:none}.moccm-market-fix a:hover,.moccm-market-fix a:focus-visible{text-decoration:underline;color:#fff}
+.moccm-market-fix .mm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.moccm-market-fix .mm-card{min-width:0;background:#fff;color:#17314a;padding:10px 13px 4px;border-radius:9px}
+.moccm-market-fix .mm-card a{color:#17314a;font-weight:700;font-size:13px}.moccm-market-fix .mm-card a:hover{color:#17314a}
+.moccm-market-fix iframe{display:block;width:100%;height:125px;border:0;background:#fff;color-scheme:light}
+.moccm-market-fix .mm-ref{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:9px}
+.moccm-market-fix .mm-ref a{display:block;border:1px solid #536e81;border-radius:6px;padding:8px 9px;font-size:12px;font-weight:600;line-height:1.45}
+.moccm-market-fix .mm-ref small{display:block;font-size:11px;font-weight:400;color:#c8d9e4}
+.moccm-market-fix .mm-note{margin:8px 0 0;max-width:none}.moccm-market-fix .mm-note a{color:#f4d79e;text-decoration:underline}
+@media(max-width:600px){.moccm-market-fix .mm-grid{grid-template-columns:1fr}.moccm-market-fix .mm-ref{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style><div class="mm-wrap"><div class="mm-head"><strong>MARKET PULSE</strong><span>Delayed / last available quotes · provider refresh 60s</span><a href="market-pulse.html">Market dashboard ↗</a></div><div class="mm-grid"><div class="mm-card"><a href="https://dhan.co/indices/nifty-50-share-price/" target="_blank" rel="noopener noreferrer">NIFTY 50 ↗</a><iframe title="NIFTY 50 delayed quote by Pricify" sandbox="allow-scripts allow-popups" referrerpolicy="no-referrer" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;body{margin:6px 0;color:#17314a;font:14px system-ui,sans-serif;background:white}a{color:#17314a}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;div data-pricify data-symbol=&quot;^NSEI&quot;&gt;&lt;small&gt;Loading provider quote…&lt;/small&gt;&lt;/div&gt;&lt;script src=&quot;https://pricify.in/widget.js&quot;&gt;&lt;/script&gt;&lt;style id=&quot;moccm-fit-style&quot;&gt;html,body{margin:0;min-width:0;max-width:100%;height:auto!important;overflow-x:hidden;box-sizing:border-box}body{padding:6px 0}body&gt;div{max-width:100%;box-sizing:border-box}img,svg,canvas{max-width:100%}&lt;/style&gt;&lt;script id=&quot;moccm-fit-script&quot;&gt;(()=&gt;{const report=()=&gt;{const b=document.body;if(!b)return;const h=Math.max(b.getBoundingClientRect().height,...Array.from(b.children).filter(e=&gt;![&#x27;SCRIPT&#x27;,&#x27;STYLE&#x27;].includes(e.tagName)).map(e=&gt;e.getBoundingClientRect().bottom+8));parent.postMessage({type:&#x27;moccm-market-height&#x27;,height:h},&#x27;*&#x27;)};addEventListener(&#x27;message&#x27;,e=&gt;{if(e.source===parent&amp;&amp;e.data&amp;&amp;e.data.type===&#x27;moccm-market-measure&#x27;)report()});addEventListener(&#x27;load&#x27;,report);if(window.ResizeObserver)new ResizeObserver(report).observe(document.body);report()})();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;" data-moccm-fit="1" scrolling="no"></iframe></div><div class="mm-card"><a href="https://dhan.co/indices/bse-sensex-share-price/" target="_blank" rel="noopener noreferrer">SENSEX ↗</a><iframe title="SENSEX delayed quote by Pricify" sandbox="allow-scripts allow-popups" referrerpolicy="no-referrer" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;body{margin:6px 0;color:#17314a;font:14px system-ui,sans-serif;background:white}a{color:#17314a}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;div data-pricify data-symbol=&quot;^BSESN&quot;&gt;&lt;small&gt;Loading provider quote…&lt;/small&gt;&lt;/div&gt;&lt;script src=&quot;https://pricify.in/widget.js&quot;&gt;&lt;/script&gt;&lt;style id=&quot;moccm-fit-style&quot;&gt;html,body{margin:0;min-width:0;max-width:100%;height:auto!important;overflow-x:hidden;box-sizing:border-box}body{padding:6px 0}body&gt;div{max-width:100%;box-sizing:border-box}img,svg,canvas{max-width:100%}&lt;/style&gt;&lt;script id=&quot;moccm-fit-script&quot;&gt;(()=&gt;{const report=()=&gt;{const b=document.body;if(!b)return;const h=Math.max(b.getBoundingClientRect().height,...Array.from(b.children).filter(e=&gt;![&#x27;SCRIPT&#x27;,&#x27;STYLE&#x27;].includes(e.tagName)).map(e=&gt;e.getBoundingClientRect().bottom+8));parent.postMessage({type:&#x27;moccm-market-height&#x27;,height:h},&#x27;*&#x27;)};addEventListener(&#x27;message&#x27;,e=&gt;{if(e.source===parent&amp;&amp;e.data&amp;&amp;e.data.type===&#x27;moccm-market-measure&#x27;)report()});addEventListener(&#x27;load&#x27;,report);if(window.ResizeObserver)new ResizeObserver(report).observe(document.body);report()})();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;" data-moccm-fit="1" scrolling="no"></iframe></div></div><div class="mm-ref"><a href="https://dhan.co/indices/nifty-bank-share-price/" target="_blank" rel="noopener noreferrer">BANK NIFTY ↗<small>NSE · source</small></a><a href="https://www.nseindia.com/market-data/live-market-indices" target="_blank" rel="noopener noreferrer">INDIA VIX ↗<small>NSE · source</small></a><a href="https://www.nseix.com/" target="_blank" rel="noopener noreferrer">GIFT NIFTY ↗<small>NSE IX futures · source</small></a><a href="https://www.nseindia.com/market-data/live-market-indices" target="_blank" rel="noopener noreferrer">NIFTY NEXT 50 ↗<small>NSE · source</small></a></div><p class="mm-note">Quotes by <a href="https://pricify.in/widgets.php" target="_blank" rel="noopener noreferrer">Pricify</a> (Yahoo Finance; not an official exchange feed). Prices may be delayed or unavailable; use the source links if the widget does not load. Other indices open their market source. <a href="https://tradingcharts.co/" target="_blank" rel="noopener noreferrer">TradingCharts</a></p></div></section>
 
-<section class="hero intro" aria-labelledby="hero-title">
-  <div class="intro-stage">
-    <canvas class="intro-canvas" aria-hidden="true"></canvas>
-    <svg class="graph" viewBox="0 0 1000 620" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="goldline" gradientUnits="userSpaceOnUse" x1="560" y1="420" x2="900" y2="60"><stop offset="0" stop-color="#8f7430"/><stop offset="1" stop-color="#f0d36e"/></linearGradient>
-    <radialGradient id="goldnode" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#f6df8c"/><stop offset="1" stop-color="#c49a2c"/></radialGradient>
-  </defs>
-  <line class="e" style="--d:0" pathLength="1" x1="20" y1="600" x2="110" y2="470"/>
-  <line class="e" style="--d:1" pathLength="1" x1="20" y1="600" x2="210" y2="500"/>
-  <line class="e" style="--d:1" pathLength="1" x1="110" y1="470" x2="210" y2="500"/>
-  <line class="e" style="--d:2" pathLength="1" x1="110" y1="470" x2="235" y2="585"/>
-  <line class="e" style="--d:2" pathLength="1" x1="210" y1="500" x2="235" y2="585"/>
-  <line class="e" style="--d:3" pathLength="1" x1="210" y1="500" x2="320" y2="380"/>
-  <line class="e" style="--d:3" pathLength="1" x1="235" y1="585" x2="320" y2="380"/>
-  <line class="e" style="--d:4" pathLength="1" x1="320" y1="380" x2="380" y2="455"/>
-  <line class="e" style="--d:5" pathLength="1" x1="320" y1="380" x2="520" y2="350"/>
-  <line class="e" style="--d:5" pathLength="1" x1="380" y1="455" x2="470" y2="520"/>
-  <line class="e" style="--d:6" pathLength="1" x1="380" y1="455" x2="520" y2="350"/>
-  <line class="e" style="--d:7" pathLength="1" x1="470" y1="520" x2="520" y2="350"/>
-  <line class="e" style="--d:7" pathLength="1" x1="470" y1="520" x2="600" y2="410"/>
-  <line class="e" style="--d:8" pathLength="1" x1="520" y1="350" x2="600" y2="410"/>
-  <line class="e g" style="--d:9" pathLength="1" x1="520" y1="350" x2="640" y2="250"/>
-  <line class="e g" style="--d:9" pathLength="1" x1="600" y1="410" x2="640" y2="250"/>
-  <line class="e g" style="--d:10" pathLength="1" x1="600" y1="410" x2="730" y2="300"/>
-  <line class="e g" style="--d:10" pathLength="1" x1="640" y1="250" x2="730" y2="300"/>
-  <line class="e g" style="--d:11" pathLength="1" x1="640" y1="250" x2="760" y2="170"/>
-  <line class="e g" style="--d:12" pathLength="1" x1="730" y1="300" x2="880" y2="70"/>
-  <line class="e g" style="--d:12" pathLength="1" x1="730" y1="300" x2="905" y2="215"/>
-  <line class="e g" style="--d:13" pathLength="1" x1="760" y1="170" x2="880" y2="70"/>
-  <line class="e g" style="--d:13" pathLength="1" x1="760" y1="170" x2="905" y2="215"/>
-  <line class="e g" style="--d:14" pathLength="1" x1="880" y1="70" x2="905" y2="215"/>
-  <line class="e g" style="--d:14" pathLength="1" x1="600" y1="410" x2="880" y2="70"/>
-  <circle class="n" style="--d:1" cx="20" cy="600" r="8"/>
-  <circle class="n" style="--d:1" cx="110" cy="470" r="9"/>
-  <circle class="n" style="--d:2" cx="210" cy="500" r="8"/>
-  <circle class="n" style="--d:3" cx="235" cy="585" r="9"/>
-  <circle class="n" style="--d:4" cx="320" cy="380" r="10"/>
-  <circle class="n" style="--d:5" cx="380" cy="455" r="9"/>
-  <circle class="n" style="--d:6" cx="470" cy="520" r="9"/>
-  <circle class="n" style="--d:6" cx="520" cy="350" r="10"/>
-  <circle class="n" style="--d:8" cx="600" cy="410" r="9"/>
-  <circle class="n g" style="--d:10" cx="640" cy="250" r="10"/>
-  <circle class="n g" style="--d:11" cx="730" cy="300" r="9"/>
-  <circle class="n g" style="--d:12" cx="760" cy="170" r="10"/>
-  <circle class="n g" style="--d:13" cx="880" cy="70" r="14"/>
-  <circle class="n g" style="--d:13" cx="905" cy="215" r="11"/>
-</svg>
-    <div class="wrap intro-copy">
-      <div class="hero-org">
-        <p>Motilal Oswal Centre for Capital Markets (MOCCM)<span>Indian Institute of Technology Bombay</span></p>
-      </div>
-      <h1 id="hero-title">Engineering the Future of Finance</h1>
-      <p class="sub">World-class centre of excellence in banking and financial markets research, education and training</p>
-      <div class="actions">
-        <a class="btn btn--gold" href="ecosystem.html">Shape the Future of Finance</a>
-        <a class="btn btn--line" href="research.html">Advance the Frontier</a>
-        <a class="btn btn--line" href="programs.html">Elevate Your Career</a>
-      </div>
+
+<div class="feature-carousel" role="region" aria-label="Centre highlights" aria-roledescription="carousel" data-carousel><div class="carousel-stage"><section class="landing-hero feature-slide" data-slide aria-roledescription="slide" aria-label="1 of 6: Welcome" aria-labelledby="hero-title">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span> MOCCM / IIT Bombay</p>
+      <h1 id="hero-title">Engineering the<br>future of <em>financial markets.</em></h1>
+      <p class="hero-summary">Global centre of excellence in financial markets, advancing knowledge, innovation, and leadership.</p>
+      <div class="hero-actions"><a class="btn btn--gold" href="programs.html">Explore programs <span aria-hidden="true">↗</span></a><a class="btn btn--line" href="research.html">Discover research <span aria-hidden="true">→</span></a></div>
+      <p class="hero-motto">Academia-led <i></i> Research-driven <i></i> Industry-focused</p>
     </div>
-    <ol class="chapters" aria-label="Industry-defined. Academia-led. Action-focused.">
-      <li class="is-active"><strong>Industry-defined.</strong><span>Simulated price paths</span></li>
-      <li><strong>Academia-led.</strong><span>An implied volatility surface</span></li>
-      <li><strong>Action-focused.</strong><span>The MOCCM network</span></li>
-    </ol>
-    <div class="intro-cue"><span class="mouse" aria-hidden="true"></span><span aria-hidden="true">Scroll to explore</span><button class="skip-intro" type="button">Skip intro</button></div>
+    <aside class="hero-side" aria-label="Centre highlights">
+  <div class="hero-side-label"><span class="signal-dot"></span> FINANCE × TECHNOLOGY</div>
+  <div class="hero-market-art" aria-hidden="true"></div>
+  <div class="hero-numbers">
+    <a href="programs.html#ug-minor"><strong>30<span> credits</span></strong><small>UG Minor</small></a>
+    <a href="programs.html#epgd"><strong>36<span> credits</span></strong><small>ePGD</small></a>
+    <a href="programs.html#phd"><strong>52<span> credits</span></strong><small>PhD coursework</small></a>
+  </div>
+  <div class="hero-side-footer">Learn. Analyse. Lead. <span>↗</span></div>
+</aside>
   </div>
 </section>
-
-<section class="section" aria-labelledby="vision-title">
-  <div class="wrap split">
-    <h2 id="vision-title" data-split>Vision</h2>
-    <div>
-      <p class="statement" data-words>India's premier innovation engine for Capital Markets: convening high-impact collaboration, delivering actionable research, and supplying future-ready talent to the global financial services industry.</p>
-      <a class="more" href="about.html">How the Innovation Engine works</a>
+<section class="landing-hero feature-slide slide-leadership" data-slide hidden aria-roledescription="slide" aria-label="2 of 6: Leadership">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span>Leadership / IIT Bombay</p>
+      <h2>A vision for <em>financial excellence.</em></h2>
+      <p class="hero-summary">The Centre brings together academia, industry, regulators, and government to foster knowledge, collaboration, and innovation.</p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="about.html#pic-title">Read the full message <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="slide-visual">
+      <div class="leadership-visual pic-profile">
+        <img src="motilal_images/web/sonti.jpg" alt="Prof. S.V.D. Nageswara Rao" width="180" height="180" class="pic-photo">
+        <h3>Prof. S.V.D. Nageswara Rao</h3>
+        <p>Head, MOCCM</p>
+        <a class="leadership-profile-link" href="https://www.som.iitb.ac.in/sonti/" target="_blank" rel="noopener noreferrer">profile ↗</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="stats-band" aria-label="The Centre in numbers">
-  <ul class="wrap stats">
-    <li><span class="num" data-count="16">16</span><span class="lbl">Areas of research</span></li>
-    <li><span class="num" data-count="11">11</span><span class="lbl">Faculty members</span></li>
-    <li><span class="num" data-count="9">9</span><span class="lbl">Advisory board members</span></li>
-    <li><span class="num" data-count="3">3</span><span class="lbl">Labs for trading, high-frequency strategy and banking</span></li>
-  </ul>
-</section>
-
-<section class="section section--paper" aria-labelledby="research-title">
-  <div class="wrap">
-    <h2 id="research-title">Solving for the Indian Financial Sector</h2>
-    <p class="lede">We don't just publish papers; we build prototypes, frameworks, and policy tools.</p>
-    <div class="rows">
-      <div>
-        <h3>Multimodal AI for Stock Price Prediction</h3>
-        <p>Developing frameworks to synthesize text, audio, and market data for better forecasting.</p>
-      </div>
-      <div>
-        <h3>Vernacular LLMs for Finance</h3>
-        <p>Breaking language barriers in Indian finance with specialized Large Language Models.</p>
-      </div>
-      <div>
-        <h3>AI-Driven Financial Reasoning</h3>
-        <p>Enhancing decision-making transparency in automated financial systems.</p>
-      </div>
-      <div>
-        <h3>FinTech Innovation Sandbox <span class="tag">Coming soon</span></h3>
-        <p>Initial focus on compliance tech (RegTech and SupTech).</p>
+<section class="landing-hero feature-slide slide-events" data-slide hidden aria-roledescription="slide" aria-label="3 of 6: Events">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span>Conferences / Seminars / Workshops</p>
+      <h2>Where ideas <em>meet industry.</em></h2>
+      <p class="hero-summary">Explore the Centre’s conferences, symposia, workshops and talks.</p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="news-events.html">Explore events <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <p style="margin-top:32px"><a class="more" href="research.html">See all areas of research</a></p>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="programs-title">
-  <div class="wrap">
-    <h2 id="programs-title">Forging the Next Generation of FinTech Leaders</h2>
-    <p class="lede">Academic programs commencing soon.</p>
-    <nav class="index" aria-label="Programs">
-      <a href="programs.html#ug-minor">
-        <h3>Undergraduate (Minor in Financial Markets)</h3>
-        <span>A minimum of 30 credits from ten courses, with selection based on CGPA.</span>
-        <span class="go">Details</span>
-      </a>
-      <a href="programs.html#phd">
-        <h3>PhD (Financial Markets)</h3>
-        <span>A minimum of 52 credits of coursework, then research toward the Ph.D.</span>
-        <span class="go">Details</span>
-      </a>
-      <a href="programs.html#epgd">
-        <h3>ePGD (Financial Markets)</h3>
-        <span>An online PG Diploma of 36 credits, with evaluation in person.</span>
-        <span class="go">Details</span>
-      </a>
-      <a href="programs.html#certificates">
-        <h3>Certificate Programs</h3>
-        <span>Specialized skills in financial markets and emerging technologies.</span>
-        <span class="go">Details</span>
-      </a>
-    </nav>
-  </div>
-</section>
-
-<section class="section section--paper" aria-labelledby="partners-title">
-  <div class="wrap split">
-    <div>
-      <h2 id="partners-title">Partners</h2>
-    </div>
-    <div>
-      <div class="partners" style="margin-top:0">
-        <img src="motilal_images/web/iitblogodark.png" alt="IIT Bombay" width="240" height="234">
-        <img class="wide" src="motilal_images/web/motilaloswal.png" alt="Motilal Oswal Financial Services" width="480" height="188">
+    <div class="slide-visual">
+      <div class="slider-event-photo">
+        <img src="motilal_images/events/macro-finance-forum/macro-01.webp" alt="Inaugural Macro-Finance Forum" loading="lazy">
+        <span>Conversations that matter · MOCCM</span>
       </div>
-      <p style="margin-top:32px"><a class="more" href="ecosystem.html">Meet the advisory board, team and faculty</a></p>
     </div>
   </div>
 </section>
 
-<section class="cta-band" aria-labelledby="careers-title">
-  <div class="wrap">
-    <div>
-      <h2 id="careers-title">Careers</h2>
-      <p>Join our world-class team. Faculty and staff positions are open.</p>
+<section class="landing-hero feature-slide slide-research" data-slide hidden aria-roledescription="slide" aria-label="4 of 6: Research">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span>Research &amp; innovation</p>
+      <h2>New frontiers <em>in finance.</em></h2>
+      <p class="hero-summary">From explainable impact investing to agentic AI in mutual funds, explore ongoing research at the Centre.</p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="research.html#projects">Discover research <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
-    <a class="btn btn--gold" href="careers.html">View open positions</a>
+    <div class="slide-visual">
+      <div class="slide-projects">
+        <article>
+          <small>01 / IMPACT INVESTING</small>
+          <h3>Explainable AI for impact investing</h3>
+          <p>PI: Prof. Varadraj Bapat</p>
+          <a class="portal-link portal-project-link" href="project-impact-investing.html">Project details ↗</a>
+        </article>
+        <article>
+          <small>02 / AGENTIC AI</small>
+          <h3>Beyond human fund managers</h3>
+          <p>PI: Prof. Ved Beloskar</p>
+          <a class="portal-link portal-project-link" href="project-agentic-ai.html">Project details ↗</a>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <h2>Motilal Oswal Centre for Capital Markets</h2>
-      <p>Indian Institute of Technology Bombay<br>Industry-defined. Academia-led. Action-focused.</p>
+
+<section class="landing-hero feature-slide slide-programs" data-slide hidden aria-roledescription="slide" aria-label="5 of 6: Programs">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span>Education &amp; training</p>
+      <h2>Learn. Analyse. <em>Lead.</em></h2>
+      <p class="hero-summary">Build a strong foundation in financial markets through multidisciplinary academic programs.</p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="programs.html">Explore programs <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
-    <div>
-      <h3>Contact</h3>
-      <address>
-        IIT Bombay, Powai, Mumbai – 400076<br>
-        <a href="mailto:sonti@iitb.ac.in">sonti[at]iitb.ac.in</a><br>
-        <a href="mailto:program.director.moccm@iitb.ac.in">program.director.moccm[at]iitb.ac.in</a>
-      </address>
+    <div class="slide-visual">
+      <div class="slide-credits">
+        <a href="programs.html#ug-minor"><strong>30</strong><span>Credits · UG Minor</span></a>
+        <a href="programs.html#epgd"><strong>36</strong><span>Credits · ePGD</span></a>
+        <a href="programs.html#phd"><strong>52</strong><span>Credits · PhD coursework</span></a>
+      </div>
     </div>
-    <nav aria-label="Footer">
-      <h3>Explore</h3>
-      <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="ecosystem.html">Ecosystem</a></li>
+  </div>
+</section>
+
+<section class="landing-hero feature-slide slide-careers" data-slide hidden aria-roledescription="slide" aria-label="6 of 6: Careers">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span>Careers / IIT Bombay</p>
+      <h2>Shape ideas. <em>Drive innovation.</em></h2>
+      <p class="hero-summary">Explore faculty opportunities at the Motilal Oswal Centre for Capital Markets.</p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="careers.html">View opportunities <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="slide-visual">
+      <div class="slide-career-art">
+        <span>Academia-Led</span>
+        <span>Research-Driven</span>
+        <span>Industry-Focused</span>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="carousel-controls" hidden>
+  <div class="wrap carousel-control-layout">
+    <div class="slide-indicators">
+      <button type="button" data-go="0" aria-label="Slide 1: Welcome" aria-current="true"><span>01</span><b>Welcome</b></button>
+      <button type="button" data-go="1" aria-label="Slide 2: Leadership"><span>02</span><b>Leadership</b></button>
+      <button type="button" data-go="2" aria-label="Slide 3: Events"><span>03</span><b>Events</b></button>
+      <button type="button" data-go="3" aria-label="Slide 4: Research"><span>04</span><b>Research</b></button>
+      <button type="button" data-go="4" aria-label="Slide 5: Programs"><span>05</span><b>Programs</b></button>
+      <button type="button" data-go="5" aria-label="Slide 6: Careers"><span>06</span><b>Careers</b></button>
+    </div>
+    <div class="slide-arrows">
+      <button type="button" data-prev aria-label="Previous slide">←</button>
+      <button type="button" data-next aria-label="Next slide">→</button>
+      <button type="button" data-pause aria-label="Pause automatic rotation">Ⅱ</button>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+<section class="quick-strip" aria-label="Explore the Centre"><div class="wrap quick-grid">
+  <a href="about.html"><span class="quick-num">01</span><span><strong>About the Centre</strong><small>Our vision &amp; leadership</small></span><b>↗</b></a>
+  <a href="research.html"><span class="quick-num">02</span><span><strong>Research</strong><small>Ideas into impact</small></span><b>↗</b></a>
+  <a href="programs.html"><span class="quick-num">03</span><span><strong>Academic programs</strong><small>Build your expertise</small></span><b>↗</b></a>
+  <a href="news-events.html"><span class="quick-num">04</span><span><strong>Events</strong><small>Conversations that matter</small></span><b>↗</b></a>
+</div></section>
+<section class="section home-events" aria-labelledby="home-events-title"><div class="wrap">
+  <div class="section-top"><div><p class="eyebrow">Connect &amp; collaborate</p><h2 id="home-events-title">At the Centre</h2></div><a class="text-link" href="news-events.html">All events <span>↗</span></a></div>
+  <div class="event-home-layout"><div id="upcoming-events"><h3 class="small-heading">Upcoming events</h3><div class="home-upcoming" id="home-upcoming"><a href="./pensions-symposium-2027.html"
+   class="event-card"
+   data-event-date="2027-01-15">
+
+  
+
+  <div class="event-card-content">
+    <span class="event-card-date">15 January 2027</span>
+
+    <h3>From Savings to Security</h3>
+
+    <p class="event-card-description">
+      MOCCM Symposium on Rethinking India’s Pension System at
+      IIT Bombay.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+  </div>
+</a>
+<a href="./icfmcf-2027.html"
+   class="event-card"
+   data-event-date="2027-07-08">
+
+  <div class="event-card-image">
+    <img src="motilal_images/events/icfmcf-2027/poster.webp"
+         alt="ICFMCF 2027 Conference">
+  </div>
+
+  <div class="event-card-content">
+
+    <span class="event-card-date">
+      08 – 10 July 2027
+    </span>
+
+    <h3>ICFMCF 2027</h3>
+
+    <p class="event-card-description">
+      9th Pan-IIT International Conference on Financial
+      Markets and Corporate Finance at IIT Bombay.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+
+  </div>
+</a></div><p class="empty-note" id="home-no-upcoming" hidden>No upcoming events are listed.</p></div>
+  <div><h3 class="small-heading">From our events</h3><div class="home-past" id="home-past"><a href="inaugural-macro-finance-forum.html"
+           class="event-card"
+           data-event-date="2026-08-21">
+
+          <div class="event-card-image">
+            <img
+              src="motilal_images/events/macro-finance-forum/macro-01.webp"
+              alt="Inaugural Macro-Finance Forum at IIT Bombay"
+              loading="lazy">
+          </div>
+
+          <div class="event-card-content">
+
+            <span class="event-card-date">
+              21 August 2026
+            </span>
+
+            <h3>
+              Inaugural Macro-Finance Forum: The Gross vs Net FDI Divergence in India
+            </h3>
+
+            <p class="event-card-description">
+              Understanding India's changing FDI flows through
+              the perspectives of leading economists, policymakers
+              and financial market experts.
+            </p>
+
+            <div class="event-card-link">
+              View Event Details <span>→</span>
+            </div>
+
+          </div>
+        </a>
+<a href="phd-workshop-viral-acharya.html"
+   class="event-card"
+   data-event-date="2026-08-20">
+
+  <div class="event-card-image">
+    <img
+      src="motilal_images/events/phd-workshop-viral-acharya/phd-workshop01.webp"
+      alt="Dr. Viral V. Acharya with participants at the PhD workshop"
+      loading="lazy">
+  </div>
+
+  <div class="event-card-content">
+
+    <span class="event-card-date">
+      20 August 2026
+    </span>
+
+    <h3>
+      Decoding Macro-Uncertainty: PhD Workshop with Dr. Viral V. Acharya
+    </h3>
+
+    <p class="event-card-description">
+      A research-focused workshop exploring inflation uncertainty,
+      empirical frameworks and the connection between academic
+      inquiry and national R&D ambition.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+
+  </div>
+</a>
+<a href="black-box-signal-hunt.html"
+   class="event-card"
+   data-event-date="2026-06-15">
+
+ <div class="event-card-image">
+    <img
+        src="./motilal_images/events/black-box-signal-hunt/black-box-hunt01.webp"
+        alt="MOCCM Black-Box Signal Hunt 2026 event poster"
+        loading="lazy"
+        onerror="this.onerror=null; this.src=''; this.alt='Image not found: check the image path';">
+</div>
+  <div class="event-card-content">
+
+    <span class="event-card-date">
+      15 June 2026
+    </span>
+
+    <h3>
+      MOCCM Black-Box Signal Hunt 2026: 144 Student Teams Take on Quantitative Finance
+    </h3>
+
+    <p class="event-card-description">
+      144 student teams took on a 48-hour quantitative finance
+      challenge using 9.5 million rows of market data, with
+      a strict no-AI mandate.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+
+  </div>
+</a>
+<a href="finnext-2026.html"
+           class="event-card"
+           data-event-date="2026-04-18">
+
+          <div class="event-card-image">
+            <img
+              src="motilal_images/events/finnext-2026/finnext-02.webp"
+              alt="FinNext 2026 symposium at IIT Bombay"
+              loading="lazy">
+          </div>
+
+          <div class="event-card-content">
+
+            <span class="event-card-date">
+              18 April 2026
+            </span>
+
+            <h3>
+              FinNext 2026: Shaping the Future of India's Capital Markets
+            </h3>
+
+            <p class="event-card-description">
+              Digital, Green, Intelligent and Inclusive:
+              Exploring the forces transforming India's
+              financial markets.
+            </p>
+
+            <div class="event-card-link">
+              View Event Details <span>→</span>
+            </div>
+
+          </div>
+        </a>
+<a href="viral-acharya-masterclass.html"
+           class="event-card"
+           data-event-date="2026-02-06">
+
+          <div class="event-card-image">
+            <img
+              src="motilal_images/events/viral-acharya-masterclass/viral-02.webp"
+              alt="Dr. Viral Acharya masterclass at IIT Bombay"
+              loading="lazy">
+          </div>
+
+          <div class="event-card-content">
+
+            <span class="event-card-date">
+              6 February 2026
+            </span>
+
+            <h3>
+              Masterclass with Dr. Viral Acharya: The Lifecycle of Money
+            </h3>
+
+            <p class="event-card-description">
+              Exploring the changing global financial architecture,
+              the future of the US dollar and the emergence of
+              new forms of money.
+            </p>
+
+            <div class="event-card-link">
+              View Event Details <span>→</span>
+            </div>
+
+          </div>
+        </a></div></div></div>
+</div></section>
+<section id="projects" class="section research-band" aria-labelledby="home-research-title"><div class="wrap">
+  <div class="section-top"><div><p class="eyebrow light">Research &amp; innovation</p><h2 id="home-research-title">Ideas shaping tomorrow.</h2><p>Ongoing research projects at MOCCM.</p></div><a class="text-link" href="research.html#projects">Explore research <span>↗</span></a></div>
+  <div class="home-research-grid">
+    <article class="research-feature"><span class="research-number">01 / IMPACT INVESTING</span><div class="research-visual visual-one" aria-hidden="true"></div><h3>An Explainable Indic Principles Based Impact Investing Framework: XAI-Assisted Evaluation Model</h3><p>PI: Prof. Varadraj Bapat</p><a class="portal-link portal-project-link" href="project-impact-investing.html">Project details ↗</a></article>
+    <article class="research-feature"><span class="research-number">02 / AGENTIC AI</span><div class="research-visual visual-two" aria-hidden="true"></div><h3>Beyond Human Fund Managers: An Agentic AI Approach to Mutual Funds in India</h3><p>PI: Prof. Ved Beloskar</p><p>Co-PIs: Prof. S.V.D. Nageswara Rao · Prof. Srinwanti Chaudhury · Prof. Ankur Kulkarni</p><a class="portal-link portal-project-link" href="project-agentic-ai.html">Project details ↗</a></article>
+  </div>
+</div></section>
+<section class="section home-programs" aria-labelledby="programs-title"><div class="wrap">
+  <div class="section-top"><div><p class="eyebrow">Education &amp; training</p><h2 id="programs-title">Nurturing tomorrow’s leaders.</h2></div><a class="text-link" href="programs.html">All programs <span>↗</span></a></div>
+  <div class="academic-grid">
+    <a id="ug-minor" class="academic-card" href="programs.html#ug-minor"><span class="academic-type">UNDERGRADUATE</span><strong class="academic-number">30 <small>credits</small></strong><h3>Minor in Financial Markets</h3><p>Ten courses across the foundations of finance.</p><span class="academic-link">Explore program ↗</span></a>
+    <a class="academic-card" href="programs.html#epgd"><span class="academic-type">POSTGRADUATE</span><strong class="academic-number">36 <small>credits</small></strong><h3>ePGD in Financial Markets</h3><p>Online PG Diploma with in-person evaluation.</p><span class="academic-link">Explore program ↗</span></a>
+    <a class="academic-card" href="programs.html#phd"><span class="academic-type">DOCTORAL</span><strong class="academic-number">52 <small>credits</small></strong><h3>PhD in Financial Markets</h3><p>Coursework followed by doctoral research.</p><span class="academic-link">Explore program ↗</span></a>
+    <a class="academic-card" href="programs.html#certificates"><span class="academic-type">PROFESSIONAL</span><strong class="academic-number">AI <small>&amp; finance</small></strong><h3>Certificate Programs</h3><p>Specialised skills in finance and emerging technologies.</p><span class="academic-link">Explore programs ↗</span></a>
+  </div>
+</div></section>
+<section class="section home-people" aria-labelledby="home-pic-title"><div class="wrap"><div class="section-top"><div><p class="eyebrow">Our leadership</p><h2 id="home-pic-title">Message from the Head, MOCCM</h2></div><a class="text-link" href="people.html">Meet the people <span>↗</span></a></div><div class="pic-message-card">
+<!-- LEFT: PROFESSOR PHOTO -->
+<div class="pic-profile">
+<img alt="Prof. S.V.D. Nageswara Rao" class="pic-photo" decoding="async" height="180" loading="lazy" src="motilal_images/web/sonti.jpg" width="180"/>
+<h3>Prof. S.V.D. Nageswara Rao</h3>
+<span>Head, MOCCM</span>
+</div>
+<!-- RIGHT: PROFESSOR MESSAGE -->
+<div class="pic-message-content">
+<span class="message-quote">“</span>
+<p>
+                    The long cherished dream of setting up a world class centre
+                    for capital markets in the financial capital of India is
+                    realized. I am very happy and privileged to lead the
+                    Motilal Oswal Centre for Capital Markets.
+                </p>
+<p>
+                    The objective is to make the Centre a go to place for any
+                    support in research, training, and policy formulation in
+                    the areas of banking, financial markets, and insurance
+                    in the country.
+                </p>
+<p>
+                    The Centre brings together academia, industry, regulators,
+                    and government to foster knowledge, collaboration, and
+                    innovation.
+                </p>
+<span class="message-quote closing-quote">”</span>
+<div class="pic-signature"></div>
+</div>
+</div></div></section>
+<section id="careers" class="home-careers"><div class="wrap"><div><p class="eyebrow light">Careers at MOCCM</p><h2>Shape ideas. Drive innovation.</h2><p>Explore faculty opportunities at IIT Bombay.</p></div><a class="btn btn--gold" href="careers.html">Explore careers ↗</a></div></section>
+
+<section class="portal-band portal-dark" id="student-research"><div class="portal-wrap portal-project-cta"><div><p class="portal-kicker">Research opportunities</p><h3>Have a research idea?</h3><p>Schedule an appointment to discuss your interests.</p></div><a class="portal-button" href="student-proposals.html">Submit interest ↗</a></div></section>
+</main><footer class="site-footer"><div class="wrap">
+<div><p class="eyebrow light">MOCCM / IIT Bombay</p><h2>Motilal Oswal Centre for Capital Markets</h2><p>Indian Institute of Technology Bombay<br>Academia-led. Research-driven. Industry-focused.</p></div>
+<div><h3>Contact</h3><address>IIT Bombay, Powai, Mumbai – 400076<br><a href="mailto:office.ccm@iitb.ac.in">office.ccm@iitb.ac.in</a></address>
+<div class="moccm-footer-logos" aria-label="Institutional logos"><img src="motilal_images/web/iitblogo.png" alt="IIT Bombay" width="240" height="234" loading="lazy"><img src="motilal_images/web/moccm-logo-light.png" alt="Motilal Oswal Centre for Capital Markets" width="640" height="247" loading="lazy"></div></div>
+<nav aria-label="Footer"><h3>Explore</h3><ul>        <li><a href="about.html">About</a></li>
+        <li><a href="people.html">People</a></li>
         <li><a href="research.html">Research</a></li>
+        <li><a href="news-events.html">Events</a></li>
         <li><a href="programs.html">Programs</a></li>
         <li><a href="careers.html">Careers</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <p class="legal">© 2026 Motilal Oswal Centre for Capital Markets, IIT Bombay. All rights reserved.</p>
-  </div>
-</footer>
-<script src="assets/vendor/gsap.min.js?v=fa1aeabc" defer></script>
-<script src="assets/vendor/ScrollTrigger.min.js?v=ecd3242f" defer></script>
-<script src="assets/vendor/SplitText.min.js?v=f59793f6" defer></script>
-<script src="assets/vendor/lenis.min.js?v=44dcd10f" defer></script>
-<script src="assets/site.js?v=5cdd7c9c" defer></script>
-<script src="assets/motion.js?v=79769662" defer></script>
-<script type="module" src="assets/hero3d.js?v=c223a064"></script>
-</body>
-</html>
+        <li><a href="contact.html">Contact</a></li></ul></nav>
+<p class="legal">© 2026 Motilal Oswal Centre for Capital Markets, IIT Bombay. All rights reserved.</p></div></footer>
+<script src="assets/design.js?v=3635b55a" defer></script><script src="assets/portal.js?v=56337371" defer></script>
+<script src="assets/moccm-v5.js?v=24faad84" defer></script>
+</body></html>

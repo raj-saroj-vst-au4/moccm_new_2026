@@ -1,0 +1,13 @@
+/* V5.1: only the requested banner backgrounds and footer branding. */
+.page-index .feature-carousel .slide-events .hero-art,
+.page-index .slide-events .hero-art {
+  background: linear-gradient(90deg,rgba(8,26,46,.94) 0%,rgba(8,26,46,.76) 48%,rgba(8,26,46,.42) 100%),url('../motilal_images/events/finnext-2026/finnext-02.webp') center 45%/cover no-repeat,#102b46 !important;
+}
+/* The installer fills in the restored pension card image or motif below. */
+header.moccm-pension-hero {
+  background: linear-gradient(100deg,rgba(8,30,52,.94),rgba(20,69,108,.73)),url('pension-motif.svg') center/cover no-repeat,#102b46 !important;
+}
+.site-footer .moccm-footer-logos {display:flex;flex-wrap:wrap;align-items:center;gap:13px;margin-top:16px;max-width:100%;}
+.site-footer .moccm-footer-logos img {display:block;width:auto;height:44px;max-width:100%;object-fit:contain;}
+.site-footer .moccm-footer-logos img:last-child {height:44px;max-width:min(175px,100%);}
+@media(max-width:480px){.site-footer .moccm-footer-logos img{height:36px}.site-footer .moccm-footer-logos img:last-child{height:36px}}

@@ -1,0 +1,741 @@
+
+<!-- title: FinNext 2026 - MOCCM, IIT Bombay -->
+<!-- description: FinNext 2026: Shaping the Future of India's Capital Markets. -->
+<!-- nav: news-events -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinNext 2026 | MOCCM</title>
+
+    <style>
+        :root {
+            --navy: #102b46;
+            --gold: #c6a45c;
+            --light: #f5f6f8;
+            --text: #263445;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* EVENT HEADER */
+
+        .event-header {
+            background: var(--navy);
+            color: white;
+            padding: 65px 8%;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        .category {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .event-header h1 {
+            max-width: 1000px;
+            margin: 18px auto;
+            font-size: clamp(27px, 4vw, 42px);
+            line-height: 1.35;
+            color: #ffffff;
+        }
+
+        .event-date {
+            display: block;
+            margin-top: 18px;
+            color: #e2e8f0;
+            font-size: 16px;
+        }
+
+        .event-subtitle {
+            max-width: 800px;
+            margin: 15px auto 0;
+            color: #e2e8f0;
+            font-size: 17px;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 25px;
+        }
+
+        .event-entry {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.06);
+        }
+
+        .event-entry p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        .event-entry strong {
+            color: var(--navy);
+        }
+
+        /* HEADINGS */
+
+        .event-entry h3 {
+            color: var(--navy);
+            font-size: 27px;
+            line-height: 1.4;
+            margin: 15px 0 20px;
+        }
+
+        .event-entry h4 {
+            color: var(--navy);
+            font-size: 22px;
+            margin: 35px 0 20px;
+            padding-left: 13px;
+            border-left: 4px solid var(--gold);
+            line-height: 1.4;
+        }
+
+        /* EVENT IMAGES */
+
+        .event-feature-image {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .event-feature-image img {
+            display: block;
+            width: 100%;
+            max-height: 550px;
+            object-fit: cover;
+            border-radius: 9px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.10);
+        }
+
+        .event-feature-image figcaption {
+            margin-top: 10px;
+            color: #667085;
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        /* SPEAKER QUOTES */
+
+        .event-quote {
+            margin: 20px 0;
+            padding: 18px 22px;
+            background: #f5f6f8;
+            border-left: 4px solid var(--gold);
+            color: var(--navy);
+            font-size: 17px;
+            font-style: italic;
+            border-radius: 4px;
+        }
+
+        /* DISCUSSION SECTIONS */
+
+        .event-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin: 35px 0;
+            padding: 25px;
+            background: #f8f9fb;
+            border-radius: 10px;
+            border: 1px solid #e8ebef;
+        }
+
+        .event-section.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .event-section-content {
+            flex: 1.4;
+            min-width: 0;
+        }
+
+        .event-section-content h4 {
+            margin-top: 0;
+            font-size: 21px;
+        }
+
+        .event-section-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .event-section-photo {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .event-section-photo img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+
+        /* DIVIDER */
+
+        .event-divider {
+            height: 2px;
+            background: linear-gradient(
+                to right,
+                var(--gold),
+                transparent
+            );
+            margin: 45px 0;
+        }
+
+        /* BACK BUTTON */
+
+        .back-link {
+            display: inline-block;
+            margin: 35px 0 10px;
+            padding: 11px 22px;
+            background: var(--navy);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background .3s, color .3s;
+        }
+
+        .back-link:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            background: var(--navy);
+            color: white;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 750px) {
+
+            .event-entry {
+                padding: 25px;
+            }
+
+            .event-section,
+            .event-section.reverse {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px;
+            }
+
+            .event-section-photo img {
+                height: auto;
+                max-height: 350px;
+            }
+
+            .event-feature-image img {
+                max-height: 350px;
+            }
+
+            .event-entry h3 {
+                font-size: 23px;
+            }
+
+            .event-entry h4 {
+                font-size: 20px;
+            }
+        }
+
+        @media(max-width: 480px) {
+
+            .event-header {
+                padding: 45px 6%;
+            }
+
+            .container {
+                padding: 0 12px;
+                margin: 25px auto;
+            }
+
+            .event-entry {
+                padding: 18px;
+            }
+
+            .event-entry p {
+                text-align: left;
+            }
+
+            .event-section {
+                padding: 15px;
+            }
+
+            .event-feature-image img {
+                max-height: 260px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- EVENT HEADER -->
+
+<header class="event-header">
+
+    <div class="category">Conference</div>
+
+    <h1>
+        FinNext 2026: Shaping the Future of India's Capital Markets
+    </h1>
+
+    <div class="event-date">18 April 2026</div>
+
+    <p class="event-subtitle">
+        Digital. Green. Intelligent. Inclusive. Exploring the forces
+        transforming India's financial markets and the infrastructure
+        shaping their future.
+    </p>
+
+</header>
+
+
+<main class="container">
+
+<article class="event-entry" id="event2">
+
+    <span class="event-date"
+          style="color:var(--gold); font-weight:bold;">
+        18 April 2026
+    </span>
+
+    <h3>
+        FinNext 2026: Shaping the Future of India's Capital Markets
+    </h3>
+
+    <p>
+        The Motilal Oswal Centre for Capital Markets (MOCCM), IIT Bombay,
+        organised <strong>FinNext 2026</strong>, a day-long symposium on
+        18 April 2026, bringing together prominent leaders from India's
+        financial markets, regulatory institutions, financial services
+        and technology ecosystem.
+    </p>
+
+    <p>
+        Centred on the theme
+        <strong>Digital, Green, Intelligent, and Inclusive</strong>,
+        the symposium explored the evolving landscape of India's capital
+        markets and the technological, regulatory and institutional
+        developments shaping their next phase of growth.
+    </p>
+
+
+    <!-- MAIN EVENT IMAGE 1 -->
+
+    <figure class="event-feature-image">
+        <img
+            src="motilal_images/events/finnext-2026/finnext-02.webp"
+            alt="FinNext 2026 symposium at IIT Bombay"
+            loading="lazy">
+
+        <figcaption>
+            FinNext 2026 – MOCCM, IIT Bombay
+        </figcaption>
+    </figure>
+
+
+    <figure class="event-feature-image">
+        <img
+            src="motilal_images/events/finnext-2026/finnext-01.webp"
+            alt="FinNext symposium participants"
+            loading="lazy">
+    </figure>
+
+
+    <p>
+        The event featured senior representatives from the Securities and
+        Exchange Board of India (SEBI), Bombay Stock Exchange (BSE),
+        Multi Commodity Exchange of India (MCX), Reserve Bank of India
+        (RBI), Kotak Mahindra Bank, Kotak Mutual Fund, KPMG and
+        Citadel Securities, among others.
+    </p>
+
+
+    <!-- KEY DISCUSSIONS -->
+
+    <h4>Key Discussions and Industry Insights</h4>
+
+
+    <!-- DISCUSSION 1 -->
+
+    <div class="event-section">
+
+        <div class="event-section-content">
+
+            <h4>
+                1. Technology as an Enabler of Market Development
+                and Investor Protection
+            </h4>
+
+            <p>
+                Technology is no longer just an enabler of capital markets;
+                it is becoming the foundation upon which trust, scale and
+                resilience are built.
+            </p>
+
+            <p>
+                <strong>Kamlesh Chandra Varshney</strong>, Whole-Time Member,
+                SEBI, highlighted how technology connects investor protection,
+                market development and regulation.
+            </p>
+
+            <p>
+                Regulatory frameworks must evolve alongside innovation to
+                strengthen transparency, expand access and reinforce investor
+                confidence.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-03.webp"
+                alt="FinNext technology and investor protection discussion"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 2 -->
+
+    <div class="event-section reverse">
+
+        <div class="event-section-content">
+
+            <h4>
+                2. Expanding Retail Participation and Strengthening
+                Market Infrastructure
+            </h4>
+
+            <p>
+                <strong>Sundararaman R</strong>, Managing Director and CEO,
+                BSE India, emphasised that India's next wave of investors
+                is emerging from the country's hinterland.
+            </p>
+
+            <p>
+                Financial literacy, digital access and market infrastructure
+                are enabling millions of new investors to participate in
+                India's growth journey.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-11.webp"
+                alt="Market infrastructure discussion"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 3 -->
+
+    <div class="event-section">
+
+        <div class="event-section-content">
+
+            <h4>
+                3. Building India's Position in Global Commodity Markets
+            </h4>
+
+            <p>
+                <strong>Praveena Rai</strong>, Managing Director and CEO,
+                MCX India, highlighted India's evolving position in
+                global commodity markets.
+            </p>
+
+            <blockquote class="event-quote">
+                "For India to support a $40 trillion economy, we are
+                evolving from a 'price taker' to a 'price maker'."
+            </blockquote>
+
+            <p>
+                She discussed the importance of transport and EVs,
+                infrastructure, energy and manufacturing in shaping
+                commodity demand and strengthening global price discovery.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-10.webp"
+                alt="Global commodity markets discussion"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 4 -->
+
+    <div class="event-section reverse">
+
+        <div class="event-section-content">
+
+            <h4>
+                4. The Future of Money: CBDCs and Tokenisation
+            </h4>
+
+            <p>
+                <strong>Sirin Kumar</strong>, representing the Reserve Bank
+                of India, explored the transformative potential of emerging
+                digital financial infrastructure.
+            </p>
+
+            <blockquote class="event-quote">
+                "CBDCs and tokenisation aren't just digitising money;
+                they are building a new financial architecture through
+                asset programmability."
+            </blockquote>
+
+            <p>
+                The discussion covered programmable assets, efficiency,
+                transparency and new possibilities for financial markets.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-09.webp"
+                alt="Discussion on digital currencies"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 5 -->
+
+    <div class="event-section">
+
+        <div class="event-section-content">
+
+            <h4>
+                5. Cybersecurity in an Always-Connected Financial Ecosystem
+            </h4>
+
+            <p>
+                <strong>Kunal Pande</strong>, Partner and National Leader –
+                Digital Trust, KPMG, discussed the growing importance of
+                cybersecurity and operational resilience.
+            </p>
+
+            <p>
+                In an era of hacking-as-a-service, financial institutions
+                must move beyond threat detection and develop capabilities
+                for rapid recovery.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-07.webp"
+                alt="Cybersecurity discussion at FinNext"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 6 -->
+
+    <div class="event-section reverse">
+
+        <div class="event-section-content">
+
+            <h4>
+                6. Mobilising India's Household Wealth Towards
+                Productive Investments
+            </h4>
+
+            <p>
+                <strong>Nilesh Shah</strong>, CEO, Kotak Mutual Fund,
+                highlighted the opportunity to channel household savings
+                towards productive, long-term investments.
+            </p>
+
+            <blockquote class="event-quote">
+                "60% of India's wealth remains largely unproductive
+                in gold and real estate."
+            </blockquote>
+
+            <p>
+                Deepening financial market participation can help mobilise
+                capital for innovation, entrepreneurship and sustainable growth.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-06.webp"
+                alt="Investment and household wealth discussion"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 7 -->
+
+    <div class="event-section">
+
+        <div class="event-section-content">
+
+            <h4>
+                7. Artificial Intelligence Transforming Investment Decisions
+            </h4>
+
+            <p>
+                <strong>Shanti Ekambaram</strong>, Whole-Time Director,
+                Kotak Mahindra Bank, discussed how AI is transforming
+                investment research through pattern recognition,
+                real-time data crawling and document analysis using
+                prompt engineering.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-05.webp"
+                alt="Artificial intelligence discussion"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <!-- DISCUSSION 8 -->
+
+    <div class="event-section reverse">
+
+        <div class="event-section-content">
+
+            <h4>
+                8. Connecting Indian Markets with Global Capital
+            </h4>
+
+            <p>
+                <strong>Gustaf Ericson</strong>, representing Citadel
+                Securities, discussed India's growing role in global
+                financial markets.
+            </p>
+
+            <blockquote class="event-quote">
+                "India is an exciting opportunity for global capital."
+            </blockquote>
+
+            <p>
+                Market consistency, liquidity depth and structural clarity
+                remain important to strengthening investor confidence.
+            </p>
+
+        </div>
+
+        <figure class="event-section-photo">
+            <img
+                src="motilal_images/events/finnext-2026/finnext-04.webp"
+                alt="Global capital markets discussion"
+                loading="lazy">
+        </figure>
+
+    </div>
+
+
+    <div class="event-divider"></div>
+
+
+    <!-- CONCLUSION -->
+
+    <h4>Advancing Conversations That Shape Financial Markets</h4>
+
+
+    <figure class="event-feature-image">
+        <img
+            src="motilal_images/events/finnext-2026/finnext-08.webp"
+            alt="FinNext 2026 gathering at IIT Bombay"
+            loading="lazy">
+    </figure>
+
+
+    <p>
+        FinNext 2026 brought together perspectives from across the
+        financial ecosystem, creating a platform for meaningful
+        dialogue between academia and industry.
+    </p>
+
+    <p>
+        The symposium reinforced the importance of collaboration
+        between policymakers, market institutions, financial
+        professionals and researchers.
+    </p>
+
+    <p>
+        Through initiatives such as FinNext, MOCCM continues to build
+        a platform for industry-informed conversations, research
+        and knowledge exchange at the intersection of finance,
+        technology and innovation.
+    </p>
+
+
+</article>
+
+
+<!-- BACK TO EVENTS -->
+
+<a href="news-events.html" class="back-link">
+    &larr; Back to All Events
+</a>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+    &copy; MOCCM | IIT Bombay
+</footer>
+
+
+</body>
+</html>

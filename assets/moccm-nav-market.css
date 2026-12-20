@@ -1,0 +1,20 @@
+/* Market Pulse only: no scrolling quote strip; wrap instead of clipping cards. */
+body :is(.portal-market,.market-pulse,.moccm-market-fix) {min-width:0;max-width:100%;}
+body :is(.portal-market,.market-pulse,.moccm-market-fix) :is(.wrap,.portal-wrap,.mm-wrap) {min-width:0;max-width:100%;box-sizing:border-box;}
+body :is(.portal-market,.market-pulse,.moccm-market-fix) :is(.portal-quotes,.market-tiles,.mm-grid,.mm-ref) {
+  display:grid!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;
+  min-width:0;max-width:100%;overflow:visible!important;scroll-snap-type:none!important;
+}
+body :is(.portal-market,.market-pulse) :is(.portal-quotes,.market-tiles) {grid-template-columns:repeat(6,minmax(0,1fr))!important;}
+body .moccm-market-fix .mm-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+body .moccm-market-fix .mm-ref {grid-template-columns:repeat(4,minmax(0,1fr))!important;}
+body :is(.portal-market,.market-pulse,.moccm-market-fix) :is(.portal-quote,.market-tile,.mm-card,.mm-ref a) {min-width:0;max-width:100%;width:auto;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;scroll-snap-align:none!important;}
+body .moccm-market-fix iframe {display:block;width:100%!important;min-width:0;max-width:100%;height:180px;border:0;overflow:hidden!important;}
+body .moccm-market-fix iframe[data-moccm-fit] {height:var(--moccm-frame-height,180px)!important;}
+/* Disable the obsolete moving widget if a pre-market-fix page still contains it. */
+body .portal-free-market,body :is(.portal-market,.market-pulse) .tradingview-widget-container {display:none!important;}
+@media(max-width:1050px){body :is(.portal-market,.market-pulse) :is(.portal-quotes,.market-tiles){grid-template-columns:repeat(3,minmax(0,1fr))!important;}}
+@media(max-width:600px){body :is(.portal-market,.market-pulse) :is(.portal-quotes,.market-tiles),body .moccm-market-fix .mm-ref{grid-template-columns:repeat(2,minmax(0,1fr))!important;}body .moccm-market-fix .mm-grid{grid-template-columns:minmax(0,1fr)!important;}}
+@media(max-width:340px){body :is(.portal-market,.market-pulse) :is(.portal-quotes,.market-tiles){grid-template-columns:minmax(0,1fr)!important;}}
+/* Only the new project submenu needs space for long titles. */
+#site-nav .dropdown-menu[id$="-projects"] a {white-space:normal;overflow-wrap:anywhere;line-height:1.45;padding-right:16px;}

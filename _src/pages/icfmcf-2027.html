@@ -1,0 +1,596 @@
+<!-- title: ICFMCF 2027 - MOCCM, IIT Bombay -->
+<!-- description: 9th Pan-IIT International Conference on Financial Markets and Corporate Finance | 08–10 July 2027 -->
+<!-- nav: news-events -->
+
+<style>
+    :root {
+      --primary: #102f50;
+      --secondary: #174c79;
+      --accent: #c49a48;
+      --light: #f4f7fa;
+      --text: #283747;
+      --muted: #687888;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+.event-detail {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+.event-detail a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* HERO */
+
+    .conference-hero {
+      background:
+        linear-gradient(120deg, rgba(8, 30, 52, .97),
+        rgba(20, 69, 108, .94));
+
+      color: white;
+      padding: 85px 20px 90px;
+      text-align: center;
+    }
+
+    .hero-container {
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .conference-label {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,.4);
+      padding: 6px 18px;
+      border-radius: 30px;
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .event-header h1 {
+    max-width: 1000px;
+    margin: 18px auto;
+    font-size: clamp(27px, 4vw, 42px);
+    line-height: 1.35;
+    color: #ffffff;
+}
+
+    .conference-hero h1 {
+      font-size: clamp(30px, 5vw, 52px);
+      line-height: 1.25;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .conference-hero h2 {
+      color: #e5c37d;
+      font-size: clamp(20px, 3vw, 27px);
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero-organizer {
+      font-size: 17px;
+      margin-top: 12px;
+      color: #e0e8f0;
+    }
+
+    .hero-date {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 28px;
+      border-radius: 5px;
+      background: var(--accent);
+      color: #172c40;
+      font-weight: 700;
+      font-size: 17px;
+    }
+
+    /* COMMON SECTIONS */
+
+    .section-container {
+      max-width: 1150px;
+      padding: 65px 25px;
+      margin: auto;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      color: var(--primary);
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .section-heading span {
+      display: block;
+      width: 65px;
+      height: 3px;
+      background: var(--accent);
+      margin: 13px auto;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    /* CONFERENCE DETAILS */
+
+    .conference-details {
+      background: var(--light);
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .detail-card {
+      background: white;
+      padding: 27px 20px;
+      text-align: center;
+      border-radius: 8px;
+      border-bottom: 3px solid var(--accent);
+      box-shadow: 0 4px 18px rgba(0,0,0,.05);
+    }
+
+    .detail-card .detail-icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .detail-card h3 {
+      color: var(--primary);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .detail-card p {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    /* ABOUT */
+
+    .about-content {
+      max-width: 950px;
+      margin: auto;
+      font-size: 16px;
+      text-align: justify;
+    }
+
+    .about-content p {
+      margin-bottom: 17px;
+    }
+
+    /* AIM */
+
+    .aim-section {
+      background: var(--light);
+    }
+
+    .aim-content {
+      max-width: 950px;
+      margin: auto;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    /* TRACKS */
+
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .track-card {
+      border: 1px solid #e1e7ed;
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 4px 15px rgba(0,0,0,.04);
+    }
+
+    .track-card h3 {
+      background: var(--primary);
+      color: white;
+      padding: 17px 22px;
+      font-size: 19px;
+    }
+
+    .track-card ul {
+      list-style: none;
+      padding: 20px 24px;
+    }
+
+    .track-card li {
+      position: relative;
+      padding: 7px 0 7px 22px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .track-card li::before {
+      content: "›";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 21px;
+      top: 2px;
+    }
+
+    /* REGISTRATION */
+
+    .registration-section {
+      background: var(--light);
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      max-width: 950px;
+      margin: auto;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.05);
+    }
+
+    .registration-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+    }
+
+    .registration-table th {
+      background: var(--primary);
+      color: white;
+      padding: 17px 15px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .registration-table td {
+      padding: 16px 15px;
+      border-bottom: 1px solid #e5e9ed;
+      font-size: 15px;
+    }
+
+    .registration-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .registration-table tbody tr:hover {
+      background: #f7f9fb;
+    }
+
+    .registration-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 18px;
+    }
+
+    /* FOOTER */
+
+    .conference-footer {
+      background: #0b233a;
+      color: white;
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    .conference-footer h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .conference-footer p {
+      color: #c5d0db;
+      font-size: 14px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: #e5c37d;
+      font-weight: 600;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 768px) {
+      .conference-hero {
+        padding: 65px 18px;
+      }
+
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tracks-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-container {
+        padding: 48px 18px;
+      }
+
+      .section-heading h2 {
+        font-size: 25px;
+      }
+    }
+  </style>
+<div class="event-detail">
+
+<!-- HERO SECTION -->
+<header class="event-header conference-hero">
+<div class="hero-container">
+<span class="conference-label">
+        9th Pan-IIT International Conference
+      </span>
+<h1>
+        Financial Markets and Corporate Finance
+      </h1>
+<h2>ICFMCF 2027</h2>
+<p class="hero-organizer">
+        Motilal Oswal Centre for Capital Markets (MOCCM)
+      </p>
+<p class="hero-organizer">
+        Indian Institute of Technology (IIT Bombay)
+      </p>
+<div class="hero-date">
+        08 – 10 July 2027
+      </div>
+</div>
+</header>
+<!-- IMPORTANT DETAILS -->
+<section class="conference-details">
+<div class="section-container">
+<div class="details-grid">
+<div class="detail-card">
+<div class="detail-icon">📅</div>
+<h3>Conference Dates</h3>
+<p>08 – 10 July 2027</p>
+</div>
+<div class="detail-card">
+<div class="detail-icon">📍</div>
+<h3>Venue</h3>
+<p>Motilal Oswal Centre for Capital Markets</p>
+</div>
+<div class="detail-card">
+<div class="detail-icon">🎓</div>
+<h3>Host Institution</h3>
+<p>Indian Institute of Technology Bombay</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT CONFERENCE -->
+<section>
+<div class="section-container">
+<div class="section-heading">
+<h2>About the Conference</h2>
+<span></span>
+</div>
+<div class="about-content">
+<p>
+          ICFMCF is a prestigious Pan-IIT initiative, jointly organised
+          by the leading management schools of the Indian Institute
+          of Technology (IITs), including IIT Madras, IIT Bombay,
+          IIT Delhi, IIT Dhanbad, IIT Roorkee, IIT Kanpur, and
+          IIT Kharagpur.
+        </p>
+<p>
+          ICFMCF is an annual event of GAFER (Global Association of
+          Financial and Entrepreneurial Research), established by
+          the finance group of all IITs.
+        </p>
+<p>
+          The Pan-IIT conference brings together researchers from
+          academia, industry, and regulatory organisations to
+          deliberate on theoretical work, empirical findings, and
+          policy implications related to financial markets and
+          corporate finance.
+        </p>
+<p>
+          Since its inception, ICFMCF has grown into one of the
+          respected events in the discipline, known for its rigorous
+          review standards, high-quality paper presentations,
+          keynote lectures by eminent scholars, and opportunities
+          for global networking and academic collaboration.
+        </p>
+</div>
+</div>
+</section>
+<!-- AIM OF CONFERENCE -->
+<section class="aim-section">
+<div class="section-container">
+<div class="section-heading">
+<h2>Aim of the Conference</h2>
+<span></span>
+</div>
+<div class="aim-content">
+<p>
+          The aim of the conference is to provide a forum to showcase
+          cutting-edge research in the areas of financial markets,
+          corporate finance and accounting, sustainable finance
+          and climate finance, and AI in finance.
+        </p>
+<br/>
+<p>
+          The conference provides an excellent avenue for receiving
+          high-quality feedback and for professional networking
+          with researchers, academicians, and industry executives
+          working in finance and allied fields.
+        </p>
+<br/>
+<p>
+          We invite high-quality original theoretical and applied
+          empirical papers from faculty members, research scholars,
+          and industry practitioners. The conference encourages
+          interdisciplinary research and fosters knowledge sharing
+          that contributes to both academia and industry.
+        </p>
+</div>
+</div>
+</section>
+<!-- CALL FOR PAPERS AND TRACKS -->
+<section>
+<div class="section-container">
+<div class="section-heading">
+<h2>Call for Papers and Tracks</h2>
+<span></span>
+<p>
+          Submissions covering studies related to financial markets,
+          corporate finance and accounting, sustainable finance and
+          climate finance, and AI in finance are encouraged.
+        </p>
+</div>
+<div class="tracks-grid">
+<!-- TRACK 1 -->
+<div class="track-card">
+<h3>Track 1: Financial Markets</h3>
+<ul>
+<li>Investment Strategies and Asset Management</li>
+<li>Market Trends and Forecasting</li>
+<li>Banking and Financial Institutions</li>
+<li>Financial Inclusion and Payment System</li>
+<li>Behavioural Finance</li>
+<li>Macroeconomics and Market Microstructure</li>
+<li>Algorithmic and High Frequency Trading</li>
+<li>Retail Derivatives Trading</li>
+</ul>
+</div>
+<!-- TRACK 2 -->
+<div class="track-card">
+<h3>Track 2: Corporate Finance &amp; Accounting</h3>
+<ul>
+<li>Corporate Finance and Capital Structure</li>
+<li>Business Group and Ownership Structure</li>
+<li>Inventory, Receivables and Earnings Management</li>
+<li>Corporate Governance and Mergers and Acquisitions</li>
+<li>Recent Advancements in Accounting, Auditing and Disclosure Practices</li>
+</ul>
+</div>
+<!-- TRACK 3 -->
+<div class="track-card">
+<h3>Track 3: Sustainable Finance and Climate Finance</h3>
+<ul>
+<li>Green Finance and Investment</li>
+<li>Corporate Responsibility and ESG Integration</li>
+<li>Measuring and Reporting Sustainable Performance</li>
+<li>Sustainable Finance for Net Zero, Circular Economy and Sustainable Mining</li>
+<li>Policy Frameworks for Sustainable Finance</li>
+<li>Global Collaboration for Sustainable Development</li>
+</ul>
+</div>
+<!-- TRACK 4 -->
+<div class="track-card">
+<h3>Track 4: AI in Finance</h3>
+<ul>
+<li>AI-Driven Risk and Fraud Management</li>
+<li>Fintech and AI</li>
+<li>Digital Assets and Blockchain</li>
+<li>AI in Investment and Advisory</li>
+<li>AI for Financial Inclusion and Regulation</li>
+<li>LLM in Finance</li>
+<li>Data Privacy, Cybersecurity, and AI Governance in Finance</li>
+<li>Application of Agentic AI in Finance</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- CONFERENCE FEES -->
+<section class="registration-section">
+<div class="section-container">
+<div class="section-heading">
+<h2>Conference Fees and Registration</h2>
+<span></span>
+<p>Registration fee details for different categories of delegates.</p>
+</div>
+<div class="table-wrapper">
+<table class="registration-table">
+<thead>
+<tr>
+<th>Type of Delegates</th>
+<th>Early Bird Registration Fees<br/> (Till 15-05-2027)</th>
+<th>Regular Registration Fees<br/> (Till 31-05-2027)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Students / Research Scholars</td>
+<td>INR 4,000</td>
+<td>INR 5,000</td>
+</tr>
+<tr>
+<td>Faculty Members</td>
+<td>INR 6,000</td>
+<td>INR 8,000</td>
+</tr>
+<tr>
+<td>Industry Participants</td>
+<td>INR 10,000</td>
+<td>INR 12,000</td>
+</tr>
+<tr>
+<td>International Participants</td>
+<td>USD 200</td>
+<td>USD 250</td>
+</tr>
+<tr>
+<td>Delegates / Accompanying Persons</td>
+<td colspan="2">INR 4,000</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="registration-note">
+        * The above figures are excluding the applicable rate of GST.
+      </p>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="conference-footer">
+<h3>ICFMCF 2027</h3>
+<p>
+      Motilal Oswal Centre for Capital Markets (MOCCM)
+    </p>
+<p>
+      Indian Institute of Technology Bombay
+    </p>
+<p style="margin-top: 15px;">
+      08 – 10 July 2027
+    </p>
+<a class="back-link" href="index.html#upcoming-events">
+      ← Back to Upcoming Events
+    </a>
+</footer>
+
+</div>

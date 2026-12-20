@@ -1,0 +1,148 @@
+/* MOCCM finishing palette. Only presentation; no layout or content changes. */
+:root {
+  --finish-navy: #0b263e;
+  --finish-teal: #1a5964;
+  --finish-gold: #c39a52;
+  --finish-mist: #dce9ed;
+  --finish-sand: #efe3ce;
+  --finish-sage: #dce9e2;
+  --finish-ice: #edf3f7;
+  --finish-lines: repeating-linear-gradient(135deg, transparent 0 35px, rgba(27,72,85,.045) 35px 36px);
+}
+/* Solid, visibly contrasting bands. Preserve the existing dimensions, grids and cards. */
+body:not(.page-index) {background-color:var(--finish-mist)!important;}
+body:not(.page-index) main#main {background:linear-gradient(155deg,#e8eff4,#d9e7e9 48%,#ece3d3)!important;}
+body:not(.page-index) main#main > .section:not(.cta-band) {
+  background:var(--finish-lines),linear-gradient(120deg,#e0ebf0,#d0e1e5)!important;
+  border-color:#bacfd4!important;
+}
+body:not(.page-index) main#main > .section:nth-of-type(odd):not(.cta-band) {
+  background:var(--finish-lines),linear-gradient(120deg,#f2e9d8,#e8d9bd)!important;
+  border-color:#d6c5a7!important;
+}
+body:not(.page-index) main#main > .section.section--paper {
+  background:var(--finish-lines),linear-gradient(125deg,#dae8ea,#cbdde2)!important;
+}
+/* Page-specific art direction. These override the general alternating bands. */
+body.page-about main#main > .section.vision-section {background:var(--finish-lines),linear-gradient(110deg,#e2eceb,#c8dfdc)!important;}
+body.page-about main#main > .section.pic-section {background:var(--finish-lines),linear-gradient(115deg,#f1e7d6,#e4d2b0)!important;}
+body.page-about main#main > #advisory-board {background:linear-gradient(125deg,#d9e6ee,#c9dce6)!important;}
+body.page-people main#main > #partners {background:linear-gradient(120deg,#eee2ca,#f6eddf)!important;}
+body.page-people main#main > #faculty {background:var(--finish-lines),linear-gradient(135deg,#d0e1e9,#e3eef1)!important;}
+body.page-people main#main > #postdoctoral {background:linear-gradient(120deg,#e4d6bc,#f2ead8)!important;}
+body.page-people main#main > #students {background:var(--finish-lines),linear-gradient(120deg,#cfe3df,#e6efeb)!important;}
+body.page-people main#main > #team {background:linear-gradient(120deg,#e6edf4,#c9dce7)!important;}
+body.page-research main#main > #areas {background:var(--finish-lines),linear-gradient(120deg,#d0e5e0,#e4efeb)!important;}
+body.page-research main#main > #publications {background:linear-gradient(120deg,#f2e9d8,#e5d3b3)!important;}
+body.page-research main#main > #projects {background:var(--finish-lines),linear-gradient(120deg,#cfdee9,#e0eaf0)!important;}
+body.page-contact main#main > .section {background:var(--finish-lines),linear-gradient(120deg,#cfe2df,#e9e5d7)!important;}
+body.page-careers main#main > .section[aria-labelledby="post-docs-title"] {background:linear-gradient(120deg,#e9dbc2,#f4ead7)!important;}
+body.page-careers main#main > .section[aria-labelledby="staff-title"] {background:linear-gradient(120deg,#d1e4e1,#e4eeeb)!important;}
+/* Headline banners: a richer image-backed editorial header, existing text and graph retained. */
+body:not(.page-index) main#main > .page-head {
+  background:linear-gradient(100deg,rgba(8,26,46,.98) 0%,rgba(12,45,62,.91) 56%,rgba(15,74,80,.67) 100%),url('../motilal_images/web/bg.webp') center 45%/cover no-repeat,#0d3147!important;
+  border-bottom-color:var(--finish-gold)!important;
+}
+body.page-research main#main > .page-head {background:linear-gradient(100deg,#071e34f7,#124757d9 63%,#185962b5),url('../motilal_images/market_trends.jpg') center/cover no-repeat,#123e50!important;}
+body.page-news-events main#main > .page-head {background:linear-gradient(100deg,#091c30f5,#0e344ad6 60%,#1b5966b3),url('../motilal_images/events/macro-finance-forum/macro-01.webp') center 45%/cover no-repeat,#123e50!important;}
+body:not(.page-index) main#main > .page-head h1 {color:#fff!important;}
+body:not(.page-index) main#main > .page-head p {color:#edf4f6!important;}
+/* The header graph, event imagery and photos are deliberately not replaced. */
+/* Programs: alternate academic panels without adjusting their grid, tabs or sizing. */
+body.page-programs main#main .program-shell {background:var(--finish-lines),linear-gradient(125deg,#d3e2e8,#e8e4d9)!important;}
+body.page-programs main#main .programs > .program {background:linear-gradient(120deg,#f7fafb,#e0ebef)!important;border-color:#aebfc9!important;}
+body.page-programs main#main .programs > .program:nth-child(even) {background:linear-gradient(120deg,#f7f1e5,#e9d9bb)!important;border-color:#c6b28d!important;}
+body.page-programs main#main .programs > #labs {background:linear-gradient(120deg,#d9e9e5,#edf5ef)!important;}
+/* Only surrounding reading surfaces; retain conference banners (especially the pensions image). */
+body:not(.page-index) main#main > .conference-details,
+body:not(.page-index) main#main .event-detail > .conference-details,
+body:not(.page-index) main#main .event-detail > .aim-section,
+body:not(.page-index) main#main > .aim-section,
+body:not(.page-index) main#main > .lab-section,
+body:not(.page-index) main#main .event-detail > .lab-section {background:var(--finish-lines),linear-gradient(120deg,#cfe3e0,#e7f0eb)!important;}
+body:not(.page-index) main#main > .programme-section,
+body:not(.page-index) main#main > .registration-section,
+body:not(.page-index) main#main .event-detail > .programme-section,
+body:not(.page-index) main#main .event-detail > .registration-section {background:var(--finish-lines),linear-gradient(120deg,#ecdfc5,#f5eddd)!important;}
+body:not(.page-index) main#main > .event-detail {background:linear-gradient(140deg,#d4e3e9,#f0e7d5)!important;}
+body:not(.page-index) main#main .event-detail > section:not([class]),
+body:not(.page-index) main#main > section:not([class]) {background:linear-gradient(120deg,#e2ecf0,#d5e3e8)!important;}
+body:not(.page-index) main#main .event-detail > section:not([class]):nth-of-type(even),
+body:not(.page-index) main#main > section:not([class]):nth-of-type(even) {background:linear-gradient(120deg,#f0e5d0,#e7d8bc)!important;}
+body:not(.page-index) main#main .event-detail .event-header:not(.conference-hero):not(.moccm-pension-hero) {background-color:#102f47!important;}
+/* Portal: research/project/proposal/market pages share the same restrained palette. */
+body:not(.page-index) main#main .portal-band:not(.portal-dark) {background:var(--finish-lines),linear-gradient(120deg,#d4e5e3,#e9eee7)!important;}
+body:not(.page-index) main#main .portal-band:not(.portal-dark):nth-of-type(even) {background:linear-gradient(120deg,#f1e7d4,#e5d5b6)!important;}
+body:not(.page-index) main#main .portal-band.portal-dark {background:radial-gradient(ellipse at top right,#255b64,#0d293f 72%)!important;}
+body:not(.page-index) main#main .portal-hero {border-bottom-color:var(--finish-gold)!important;}
+/* Existing readable form and profile surfaces remain light. No change to project cards. */
+body:not(.page-index) main#main :is(.person,.contact-form,.registration-form) {box-shadow:0 5px 18px #16384a18;}
+/* Leadership: architectural/academic motif with the genuine portrait and current layout unchanged. */
+body.page-index .feature-carousel .feature-slide.slide-leadership,
+body.page-index .hero-slider .hero-slider__track > section.hero-slide.pic-section {
+  background:radial-gradient(ellipse at 83% 44%,#fff9e5 0%,transparent 42%),repeating-linear-gradient(90deg,transparent 0 67px,#9b825315 67px 68px),linear-gradient(115deg,rgba(255,253,246,.97) 0%,rgba(246,236,213,.94) 58%,rgba(224,205,167,.81) 100%),url('../motilal_images/web/bg.webp') center/cover no-repeat,#eee1c6!important;
+  color:#132e48!important;
+}
+body.page-index .feature-carousel .slide-leadership .hero-art {display:none!important;}
+body.page-index .feature-carousel .slide-leadership .leadership-visual {
+  background:linear-gradient(145deg,#ffffffdc,#fff8e8c9)!important;
+  border:1px solid #c6ae7d!important;
+  box-shadow:0 14px 36px #654a2420!important;
+}
+body.page-index .feature-carousel .slide-leadership .pic-photo {border-color:#b99049!important;box-shadow:0 9px 24px #604b3329!important;}
+body.page-index .feature-carousel .slide-leadership :is(h2,h3,.hero-summary,.eyebrow,.leadership-visual p) {color:#132e48!important;}
+body.page-index .feature-carousel .slide-leadership h2 em {color:#80601f!important;}
+/* Market Pulse: stationary premium market desk. Existing iframe srcdocs/data and link targets untouched. */
+body .moccm-market-fix {
+  background:radial-gradient(ellipse at 86% 0%,#1b5661 0%,transparent 55%),repeating-linear-gradient(90deg,transparent 0 69px,#d5e9e807 69px 70px),linear-gradient(115deg,#081e33,#123a50)!important;
+  border-bottom:2px solid #c49b51!important;
+  color:#eaf2f4!important;
+}
+body .moccm-market-fix .mm-head strong {color:#f6d89b!important;font-size:15px;letter-spacing:.15em;}
+body .moccm-market-fix .mm-head span {color:#d4e6ea!important;}
+body .moccm-market-fix .mm-head > a {background:#f0cc87;color:#102b43!important;border:1px solid #e2be74;border-radius:6px;padding:6px 12px;font-weight:700;font-size:12px;text-decoration:none!important;}
+body .moccm-market-fix .mm-card {background:linear-gradient(145deg,#f9fcfd,#edf5f4)!important;border:1px solid #a6c3c9;border-top:3px solid #c6a15e;border-radius:10px;box-shadow:0 6px 18px #04192b38;}
+body .moccm-market-fix .mm-card > a {color:#123a50!important;font-size:14px;font-weight:750;letter-spacing:.045em;}
+body .moccm-market-fix .mm-card iframe {background:white;border-radius:6px;margin-top:5px;}
+body .moccm-market-fix .mm-ref a {background:linear-gradient(145deg,#1b4356,#123247);border-color:#567b89!important;border-radius:8px;color:#f0f5f7!important;box-shadow:0 4px 12px #04192b25;}
+body .moccm-market-fix .mm-ref a small {color:#c6dde2!important;}
+body .moccm-market-fix .mm-ref a:hover,body .moccm-market-fix .mm-ref a:focus-visible {background:#245463!important;border-color:#f0cc87!important;}
+body .moccm-market-fix .mm-note {color:#cbdfe5!important;}
+body .moccm-market-fix .mm-note a {color:#f6d89b!important;}
+/* Older portal-market markup remains usable if the market-only fix has not been installed. */
+body .portal-market,body .market-pulse {background:radial-gradient(ellipse at 90% 0%,#215863,transparent 55%),linear-gradient(115deg,#081e33,#123a50)!important;border-bottom:2px solid #c49b51!important;color:#eff5f6!important;}
+body .portal-market .portal-quote,body .market-pulse .market-tile {background:linear-gradient(145deg,#214659,#142f43)!important;border-color:#557887!important;color:#f4f8f9!important;box-shadow:0 4px 12px #04192b20;}
+body .market-pulse .market-name,body .market-pulse .market-tile small,body .market-pulse #market-status {color:#d2e5eb!important;}
+body .market-pulse .market-tile strong {color:#fff!important;}
+body .market-pulse .market-tile [data-change].up,body .market-pulse .market-tile.is-up [data-change] {color:#92e6b2!important;}
+body .market-pulse .market-tile [data-change].down,body .market-pulse .market-tile.is-down [data-change] {color:#ffb0b0!important;}
+@media (prefers-reduced-motion:reduce) {body .moccm-market-fix a{transition:none!important;}}
+
+/* Fit 3 program stats in a single row inside .hero-numbers */
+.hero-numbers {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.hero-numbers strong {
+  font-size: 28px;
+}
+
+.hero-numbers strong span {
+  display: block;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.hero-numbers small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.3;
+  margin-top: 4px;
+}
+
+@media (max-width: 850px) {
+  .hero-numbers strong {
+    font-size: 22px;
+  }
+}

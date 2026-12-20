@@ -1,0 +1,71 @@
+<!-- title: Research Appointment — Motilal Oswal Centre for Capital Markets, IIT Bombay -->
+<!-- description: Request an appointment with MOCCM to discuss student research interests and ongoing projects. -->
+<!-- nav: research -->
+
+<section class="portal-hero">
+  <div class="portal-wrap">
+    <p class="portal-kicker">Student research / Discussion</p>
+    <h1>Schedule an appointment to discuss your research idea.</h1>
+    <p>Tell us briefly what you would like to explore and when you are available. The MOCCM team will contact you to coordinate a suitable time. Sending a request does not confirm an appointment or guarantee research supervision.</p>
+    <div class="portal-actions">
+      <a class="portal-button secondary" href="research.html#projects">Explore ongoing projects ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="portal-band">
+  <div class="portal-wrap portal-grid" style="grid-template-columns: minmax(0,2fr) minmax(0,1fr)">
+    <article class="portal-card">
+      <p class="portal-kicker">Appointment request</p>
+      <h2>Request a conversation</h2>
+      <p>Share a short overview and your preferred availability. Please avoid confidential or third-party personal information.</p>
+      <form id="research-appointment-form" class="portal-form" method="post" action="/api/appointments">
+        <div class="portal-honeypot" aria-hidden="true"><label for="website">Leave blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div><label for="full_name">Full name *</label><input id="full_name" name="full_name" required maxlength="150" autocomplete="name"></div>
+        <div><label for="email">Email *</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email"></div>
+        <div><label for="phone_number">Contact number</label><input id="phone_number" name="phone_number" type="tel" maxlength="30" autocomplete="tel"></div>
+        <div><label for="institution">Institution *</label><input id="institution" name="institution" required maxlength="200" autocomplete="organization"></div>
+        <div><label for="program">Degree / year *</label><input id="program" name="program" required maxlength="100" placeholder="e.g. B.Tech, third year"></div>
+        <div class="full"><label for="project">Project or research area *</label><select id="project" name="project" required><option value="" selected disabled>Select a project or topic</option><option value="open">Independent research idea</option><option value="impact-investing">Explainable impact investing — Prof. Varadraj Bapat</option><option value="agentic-ai">Agentic AI for mutual funds — Prof. Ved Beloskar</option></select></div>
+        <div class="full"><label for="faculty">Preferred investigator (optional)</label><input id="faculty" name="faculty" maxlength="200" placeholder="Name or research area"></div>
+        <div><label for="meeting_mode">Meeting preference *</label><select id="meeting_mode" name="meeting_mode" required><option value="" selected disabled>Select a preference</option><option value="online">Online</option><option value="in-person">In person at IIT Bombay</option><option value="no-preference">No preference</option></select></div>
+        <div><label for="availability">Preferred dates / times *</label><input id="availability" name="availability" required maxlength="500" placeholder="e.g. weekday afternoons (IST)"></div>
+        <div class="full"><label for="discussion">What would you like to discuss? *</label><textarea id="discussion" name="discussion" required maxlength="5000" placeholder="A brief summary of your research interests or questions"></textarea></div>
+        <label class="full consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that MOCCM may use these details to respond to and coordinate this appointment request. *</span></label>
+        <div class="full"><button class="portal-button" type="submit">Request an appointment ↗</button><p id="appointment-status" class="portal-status" role="status" aria-live="polite"></p></div>
+      </form>
+    </article>
+    <aside class="portal-card">
+      <p class="portal-kicker">What happens next?</p>
+      <h2>We will follow up</h2>
+      <p>The Centre will review your request and contact you by email to coordinate a suitable time. Your appointment is confirmed only after you receive a follow-up from MOCCM.</p>
+      <hr>
+      <h3>For your discussion</h3>
+      <ul><li>Bring your research question or area of interest</li><li>Note any project or investigator you would like to discuss</li><li>Share only information you are comfortable sending by email</li></ul>
+      <p>For general queries, contact <a href="mailto:office.ccm@iitb.ac.in">office.ccm@iitb.ac.in</a>.</p>
+    </aside>
+  </div>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const params = new URLSearchParams(window.location.search);
+  const status = document.getElementById("appointment-status");
+  const project = params.get("project");
+  const projectField = document.getElementById("project");
+  if (projectField && ["impact-investing", "agentic-ai"].includes(project)) {
+    projectField.value = project;
+  }
+  if (!status) return;
+  if (params.get("sent") === "1") {
+    status.textContent = "Your appointment request has been received. MOCCM will follow up by email to coordinate a suitable time.";
+  } else if (params.get("mail_error") === "1") {
+    status.textContent = "Your request was saved, but the email notification could not be sent. For follow-up, contact office.ccm@iitb.ac.in.";
+  } else if (params.get("error") === "1") {
+    status.textContent = "Please check the required fields and try again.";
+  } else {
+    return;
+  }
+  window.history.replaceState({}, document.title, window.location.pathname);
+});
+</script>

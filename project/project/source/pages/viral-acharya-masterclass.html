@@ -1,0 +1,424 @@
+
+<!-- title: Masterclass with Dr. Viral Acharya - MOCCM, IIT Bombay -->
+<!-- description: The Lifecycle of Money – Is the Dollar Empire Ending? -->
+<!-- nav: news-events -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masterclass with Dr. Viral Acharya | MOCCM</title>
+
+    <style>
+        :root {
+            --navy: #102b46;
+            --gold: #c6a45c;
+            --light: #f5f6f8;
+            --text: #263445;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Event Header */
+        .event-header {
+            background: var(--navy);
+            color: white;
+            padding: 65px 8%;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        .category {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .event-header h1 {
+            max-width: 950px;
+            margin: 15px auto;
+            font-size: clamp(28px, 4vw, 42px);
+            line-height: 1.3;
+            color: #ffffff;
+        }
+
+        .event-date {
+            margin-top: 18px;
+            color: #e2e8f0;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 25px;
+        }
+
+        .event-entry {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.06);
+        }
+
+        .event-entry p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        .event-entry h4 {
+            color: var(--navy);
+            font-size: 22px;
+            margin: 30px 0 15px;
+        }
+
+        .event-subtitle {
+            text-align: center !important;
+            color: #596779;
+            font-size: 18px;
+            font-style: italic;
+            max-width: 850px;
+            margin: 0 auto 30px !important;
+        }
+
+        /* Feature Images */
+        .event-feature-image {
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        .event-feature-image img {
+            width: 100%;
+            max-height: 520px;
+            object-fit: cover;
+            border-radius: 9px;
+            display: block;
+        }
+
+        .event-feature-image figcaption {
+            color: #687586;
+            font-size: 14px;
+            margin-top: 9px;
+            font-style: italic;
+        }
+
+        /* Alternating Discussion Sections */
+        .event-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin: 30px 0;
+            padding: 25px;
+            background: #f8f9fb;
+            border-radius: 9px;
+        }
+
+        .event-section.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .event-section-content {
+            flex: 1;
+        }
+
+        .event-section-content h4 {
+            margin-top: 0;
+        }
+
+        .event-section-content p {
+            margin-bottom: 0;
+        }
+
+        .event-section-photo {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .event-section-photo img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 9px;
+            display: block;
+        }
+
+        /* Divider */
+        .event-divider {
+            height: 3px;
+            width: 75px;
+            background: var(--gold);
+            margin: 35px 0;
+        }
+
+        /* Back Link */
+        .back-link {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 11px 22px;
+            background: var(--navy);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background .3s;
+        }
+
+        .back-link:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: var(--navy);
+            color: white;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        /* Responsive Design */
+        @media(max-width: 750px) {
+            .event-entry {
+                padding: 25px;
+            }
+
+            .event-section,
+            .event-section.reverse {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .event-section-photo {
+                width: 100%;
+            }
+
+            .event-section-photo img {
+                height: 240px;
+            }
+        }
+
+        @media(max-width: 500px) {
+            .event-header {
+                padding: 45px 6%;
+            }
+
+            .container {
+                padding: 0 15px;
+                margin: 25px auto;
+            }
+
+            .event-entry {
+                padding: 20px;
+            }
+
+            .event-entry h4 {
+                font-size: 20px;
+            }
+
+            .event-subtitle {
+                font-size: 16px;
+            }
+
+            .event-feature-image img {
+                max-height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="event-header">
+    <div class="category">Expert Masterclass</div>
+
+    <h1>
+        Masterclass with Dr. Viral Acharya:
+        The Lifecycle of Money – Is the Dollar Empire Ending?
+    </h1>
+
+    <div class="event-date">6 February 2026</div>
+</header>
+
+<main class="container">
+
+    <article class="event-entry" id="event3">
+
+        <span class="event-date">6 February 2026</span>
+
+        <h3>
+            Masterclass with Dr. Viral Acharya: The Lifecycle of Money – Is the Dollar Empire Ending?
+        </h3>
+
+        <p class="event-subtitle">
+            Exploring the changing global financial architecture,
+            the future of the US dollar and the emergence of new forms of money.
+        </p>
+
+        <!-- MAIN IMAGE -->
+
+        <figure class="event-feature-image">
+            <img
+                src="motilal_images/events/viral-acharya-masterclass/viral-02.webp"
+                alt="Dr. Viral Acharya masterclass at IIT Bombay"
+                loading="lazy">
+
+            <figcaption>
+                Masterclass with Dr. Viral Acharya – MOCCM, IIT Bombay
+            </figcaption>
+        </figure>
+
+        <p>
+            The Motilal Oswal Centre for Capital Markets (MOCCM), IIT Bombay,
+            organised a masterclass titled
+            <strong>"The Lifecycle of Money: Is the Dollar Empire Ending?"</strong>,
+            featuring <strong>Dr. Viral Acharya</strong>, Professor at NYU Stern
+            School of Business and former Deputy Governor of the Reserve Bank of India.
+        </p>
+
+        <p>
+            Held at the Prof. B. Nag Auditorium, Victor Menezes Convention
+            Centre (VMCC), IIT Bombay, the session brought attention to the
+            changing dynamics of the global financial system and the forces
+            shaping the future of money.
+        </p>
+
+        <figure class="event-feature-image">
+            <img
+                src="motilal_images/events/viral-acharya-masterclass/viral-05.webp"
+                alt="Dr. Viral Acharya addressing participants"
+                loading="lazy">
+        </figure>
+
+        <h4>Key Themes and Discussions</h4>
+
+        <!-- THEME 1 -->
+
+        <div class="event-section">
+
+            <div class="event-section-content">
+
+                <h4>1. The De-Dollarisation Dilemma</h4>
+
+                <p>
+                    The discussion explored the US dollar's continued dominance
+                    in the global financial system amid geopolitical fragmentation,
+                    growing interest in gold and questions around the future
+                    of dollar-based reserves.
+                </p>
+
+            </div>
+
+            <figure class="event-section-photo">
+                <img
+                    src="motilal_images/events/viral-acharya-masterclass/viral-03.webp"
+                    alt="Discussion on the global dollar system"
+                    loading="lazy">
+            </figure>
+
+        </div>
+
+        <!-- THEME 2 -->
+
+        <div class="event-section reverse">
+
+            <div class="event-section-content">
+
+                <h4>2. India's Position in a Changing Global Financial System</h4>
+
+                <p>
+                    The session examined India's ability to navigate global
+                    financial shifts, the challenges of economic decoupling
+                    and the role of domestic financial infrastructure in
+                    strengthening India's financial resilience.
+                </p>
+
+            </div>
+
+            <figure class="event-section-photo">
+                <img
+                    src="motilal_images/events/viral-acharya-masterclass/viral-01.webp"
+                    alt="Masterclass discussion with Dr. Viral Acharya"
+                    loading="lazy">
+            </figure>
+
+        </div>
+
+        <!-- THEME 3 -->
+
+        <h4>3. Money 2.0: The Future of Digital Money</h4>
+
+        <p>
+            The masterclass explored the evolving relationship between
+            private digital currencies, stablecoins and central bank
+            digital currencies (CBDCs), raising important questions
+            about the future of monetary systems.
+        </p>
+
+        <!-- GOOD FRIEND PREMIUM -->
+
+        <div class="event-divider"></div>
+
+        <h4>The Good Friend Premium</h4>
+
+        <p>
+            One of the key ideas discussed was the
+            <strong>"Good Friend Premium"</strong> – the value of holding
+            an asset that provides protection during periods of financial stress.
+        </p>
+
+        <p>
+            Dr. Acharya used this concept to examine how trust in traditional
+            safe-haven assets, particularly US Treasuries, is evolving,
+            and how gold and other assets are emerging in the changing
+            global financial landscape.
+        </p>
+
+        <figure class="event-feature-image">
+            <img
+                src="motilal_images/events/viral-acharya-masterclass/viral-04.webp"
+                alt="Masterclass discussion and interaction"
+                loading="lazy">
+        </figure>
+
+        <p>
+            The session also touched upon the implications of these
+            developments for India, the role of central banks and the
+            risks associated with an increasingly interconnected
+            financial system.
+        </p>
+
+        <p>
+            The masterclass provided students and participants with
+            an opportunity to engage with important questions around
+            global finance, monetary stability and the future of
+            financial markets.
+        </p>
+
+    </article>
+
+    <a href="news-events.html" class="back-link">
+        ← Back to All Events
+    </a>
+
+</main>
+
+<footer>
+    © MOCCM | IIT Bombay
+</footer>
+
+</body>
+</html>

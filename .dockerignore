@@ -1,0 +1,13 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+.env
+.env.*
+!.env.example
+inquiries.txt
+account_requests.txt
+student_proposals.txt

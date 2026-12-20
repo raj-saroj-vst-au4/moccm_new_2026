@@ -1,0 +1,684 @@
+
+<!-- title: News & Events - MOCCM, IIT Bombay -->
+<!-- description: Conferences, research seminars, masterclasses, market microstructure workshops, and centre announcements. -->
+<!-- nav: news-events -->
+
+<style>
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.events-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.events-heading {
+  color: #102b50;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.events-description {
+  color: #687383;
+  font-size: 15px;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   EVENT SECTIONS
+========================================= */
+
+.event-list-section {
+  margin-bottom: 65px;
+}
+
+.event-list-section:last-child {
+  margin-bottom: 20px;
+}
+
+.event-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 28px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e7eaf0;
+}
+
+.event-section-heading h2 {
+  color: #102b50;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.event-section-heading::before {
+  content: "";
+  width: 5px;
+  height: 30px;
+  background: #c49a43;
+  border-radius: 3px;
+}
+
+/* =========================================
+   EVENT CARD GRID
+========================================= */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 27px;
+}
+
+/* =========================================
+   EVENT CARDS
+========================================= */
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-radius: 11px;
+  overflow: hidden;
+  text-decoration: none !important;
+  color: inherit !important;
+  box-shadow: 0 3px 12px rgba(16, 43, 80, 0.06);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 13px 30px rgba(16, 43, 80, 0.14);
+  border-color: #c49a43;
+}
+
+.event-card:focus-visible {
+  outline: 3px solid #c49a43;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   CARD IMAGE
+========================================= */
+
+.event-card-image {
+  width: 100%;
+  height: 245px;
+  overflow: hidden;
+  background: #eef1f5;
+}
+
+.event-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.event-card:hover .event-card-image img {
+  transform: scale(1.06);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.event-card-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 23px 24px 24px;
+}
+
+.event-card-date {
+  display: inline-block;
+  align-self: flex-start;
+  background: #102b50;
+  color: #fff;
+  padding: 7px 13px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  margin-bottom: 15px;
+}
+
+.event-card h3 {
+  color: #102b50;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  transition: color 0.3s ease;
+}
+
+.event-card:hover h3 {
+  color: #b18a38;
+}
+
+.event-card-description {
+  color: #626b78;
+  font-size: 14.5px;
+  line-height: 1.8;
+  margin: 0 0 20px;
+}
+
+.event-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  color: #102b50;
+  font-size: 14px;
+  font-weight: 700;
+  transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.event-card:hover .event-card-link {
+  color: #b18a38;
+  gap: 14px;
+}
+
+.event-card-link span {
+  font-size: 19px;
+  line-height: 1;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.events-empty {
+  display: none;
+  padding: 40px 20px;
+  background: #f7f8fa;
+  border: 1px dashed #cbd2dc;
+  border-radius: 9px;
+  text-align: center;
+}
+
+.events-empty h3 {
+  color: #102b50;
+  font-size: 19px;
+  margin: 0 0 9px;
+}
+
+.events-empty p {
+  color: #687383;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .event-card-image {
+    height: 260px;
+  }
+
+  .events-heading {
+    font-size: 26px;
+  }
+
+  .event-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .event-card-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-card-image {
+    height: 210px;
+  }
+
+  .event-card h3 {
+    font-size: 19px;
+  }
+
+  .event-list-section {
+    margin-bottom: 45px;
+  }
+}
+</style>
+
+
+<!-- =========================================
+     PAGE HEADER
+========================================= -->
+
+<section class="page-head" aria-labelledby="page-title">
+  <div class="wrap">
+    <h1 id="page-title">Seminars &amp; Events</h1>
+    <p>
+      Conferences, seminars, symposia, workshops, and talks.
+    </p>
+  </div>
+</section>
+
+
+<!-- =========================================
+     EVENTS CONTENT
+========================================= -->
+
+<section class="section section--paper">
+  <div class="wrap events-container">
+
+
+    <!-- =====================================
+         UPCOMING EVENTS
+    ====================================== -->
+
+    <section class="event-list-section"
+         id="upcoming-events"
+         aria-labelledby="upcoming-title">
+
+      <div class="event-section-heading">
+        <h2 id="upcoming-title">Upcoming Events</h2>
+      </div>
+
+      <div class="events-grid" id="upcoming-grid">
+
+        <!-- EVENT 1: Pensions Symposium -->
+
+        <!-- MOCCM Event Card: From Savings to Security - 15 January 2027 -->
+<a href="./pensions-symposium-2027.html"
+   class="event-card"
+   data-event-date="2027-01-15">
+
+  <!--<div class="event-card-image">
+    Add the event poster at this path, or change the src to your actual poster filename
+    <img src="motilal_images/events/pensions-symposium-2027/poster.webp"
+         alt="From Savings to Security: Rethinking India's Pension System symposium poster"
+         loading="lazy">
+  </div>-->
+
+  <div class="event-card-content">
+    <span class="event-card-date">15 January 2027</span>
+
+    <h3>From Savings to Security</h3>
+
+    <p class="event-card-description">
+      MOCCM Symposium on Rethinking India’s Pension System at
+      IIT Bombay.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+  </div>
+</a>
+
+        <!-- EVENT 2: ICFMCF 2027 -->
+
+        <a href="./icfmcf-2027.html"
+   class="event-card"
+   data-event-date="2027-07-08">
+
+  <div class="event-card-image">
+    <img src="motilal_images/events/icfmcf-2027/poster.webp"
+         alt="ICFMCF 2027 Conference">
+  </div>
+
+  <div class="event-card-content">
+
+    <span class="event-card-date">
+      08 – 10 July 2027
+    </span>
+
+    <h3>ICFMCF 2027</h3>
+
+    <p class="event-card-description">
+      9th Pan-IIT International Conference on Financial
+      Markets and Corporate Finance at IIT Bombay.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+
+  </div>
+</a>
+
+      </div>
+
+      <div class="events-empty" id="upcoming-empty">
+        <h3>No Upcoming Events</h3>
+        <p>
+          There are currently no scheduled events.
+          Please check back soon for updates.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PAST EVENTS
+    ====================================== -->
+
+    <section class="event-list-section"
+         id="past-events"
+         aria-labelledby="past-title">
+
+      <div class="event-section-heading">
+        <h2 id="past-title">Past Events</h2>
+      </div>
+
+      <div class="events-grid" id="past-grid">
+
+
+        <!-- EVENT 1: MACRO-FINANCE FORUM -->
+
+        <a href="inaugural-macro-finance-forum.html"
+           class="event-card"
+           data-event-date="2026-08-21">
+
+          <div class="event-card-image">
+            <img
+              src="motilal_images/events/macro-finance-forum/macro-01.webp"
+              alt="Inaugural Macro-Finance Forum at IIT Bombay"
+              loading="lazy">
+          </div>
+
+          <div class="event-card-content">
+
+            <span class="event-card-date">
+              21 August 2026
+            </span>
+
+            <h3>
+              Inaugural Macro-Finance Forum: The Gross vs Net FDI Divergence in India
+            </h3>
+
+            <p class="event-card-description">
+              Understanding India's changing FDI flows through
+              the perspectives of leading economists, policymakers
+              and financial market experts.
+            </p>
+
+            <div class="event-card-link">
+              View Event Details <span>→</span>
+            </div>
+
+          </div>
+        </a>
+        
+
+<!-- EVENT 2: PHD WORKSHOP WITH DR. VIRAL V. ACHARYA -->
+
+<a href="phd-workshop-viral-acharya.html"
+   class="event-card"
+   data-event-date="2026-08-20">
+
+  <div class="event-card-image">
+    <img
+      src="motilal_images/events/phd-workshop-viral-acharya/phd-workshop01.webp"
+      alt="Dr. Viral V. Acharya with participants at the PhD workshop"
+      loading="lazy">
+  </div>
+
+  <div class="event-card-content">
+
+    <span class="event-card-date">
+      20 August 2026
+    </span>
+
+    <h3>
+      Decoding Macro-Uncertainty: PhD Workshop with Dr. Viral V. Acharya
+    </h3>
+
+    <p class="event-card-description">
+      A research-focused workshop exploring inflation uncertainty,
+      empirical frameworks and the connection between academic
+      inquiry and national R&D ambition.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+
+  </div>
+</a>
+
+
+<!-- EVENT 3: MOCCM BLACK-BOX SIGNAL HUNT 2026 -->
+
+<a href="black-box-signal-hunt.html"
+   class="event-card"
+   data-event-date="2026-06-15">
+
+ <div class="event-card-image">
+    <img
+        src="./motilal_images/events/black-box-signal-hunt/black-box-hunt01.webp"
+        alt="MOCCM Black-Box Signal Hunt 2026 event poster"
+        loading="lazy"
+        onerror="this.onerror=null; this.src=''; this.alt='Image not found: check the image path';">
+</div>
+  <div class="event-card-content">
+
+    <span class="event-card-date">
+      15 June 2026
+    </span>
+
+    <h3>
+      MOCCM Black-Box Signal Hunt 2026: 144 Student Teams Take on Quantitative Finance
+    </h3>
+
+    <p class="event-card-description">
+      144 student teams took on a 48-hour quantitative finance
+      challenge using 9.5 million rows of market data, with
+      a strict no-AI mandate.
+    </p>
+
+    <div class="event-card-link">
+      View Event Details <span>→</span>
+    </div>
+
+  </div>
+</a>
+
+
+        <!-- EVENT 4: FINNEXT 2026 -->
+
+        <a href="finnext-2026.html"
+           class="event-card"
+           data-event-date="2026-04-18">
+
+          <div class="event-card-image">
+            <img
+              src="motilal_images/events/finnext-2026/finnext-02.webp"
+              alt="FinNext 2026 symposium at IIT Bombay"
+              loading="lazy">
+          </div>
+
+          <div class="event-card-content">
+
+            <span class="event-card-date">
+              18 April 2026
+            </span>
+
+            <h3>
+              FinNext 2026: Shaping the Future of India's Capital Markets
+            </h3>
+
+            <p class="event-card-description">
+              Digital, Green, Intelligent and Inclusive:
+              Exploring the forces transforming India's
+              financial markets.
+            </p>
+
+            <div class="event-card-link">
+              View Event Details <span>→</span>
+            </div>
+
+          </div>
+        </a>
+
+
+        <!-- EVENT 5: VIRAL ACHARYA MASTERCLASS -->
+
+        <a href="viral-acharya-masterclass.html"
+           class="event-card"
+           data-event-date="2026-02-06">
+
+          <div class="event-card-image">
+            <img
+              src="motilal_images/events/viral-acharya-masterclass/viral-02.webp"
+              alt="Dr. Viral Acharya masterclass at IIT Bombay"
+              loading="lazy">
+          </div>
+
+          <div class="event-card-content">
+
+            <span class="event-card-date">
+              6 February 2026
+            </span>
+
+            <h3>
+              Masterclass with Dr. Viral Acharya: The Lifecycle of Money
+            </h3>
+
+            <p class="event-card-description">
+              Exploring the changing global financial architecture,
+              the future of the US dollar and the emergence of
+              new forms of money.
+            </p>
+
+            <div class="event-card-link">
+              View Event Details <span>→</span>
+            </div>
+
+          </div>
+        </a>
+
+
+      </div>
+
+      <div class="events-empty" id="past-empty">
+        <h3>No Past Events</h3>
+        <p>Past event details will appear here.</p>
+      </div>
+
+    </section>
+
+  </div>
+</section>
+
+
+<!-- =========================================
+     AUTOMATIC EVENT CLASSIFICATION & SORTING
+========================================= -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  const upcomingGrid = document.getElementById("upcoming-grid");
+  const pastGrid = document.getElementById("past-grid");
+
+  const upcomingEmpty = document.getElementById("upcoming-empty");
+  const pastEmpty = document.getElementById("past-empty");
+
+  const eventCards = document.querySelectorAll(".event-card");
+
+  eventCards.forEach(function (card) {
+
+    const dateValue = card.getAttribute("data-event-date");
+
+    if (!dateValue) return;
+
+    // Parse date in local time to avoid timezone issues.
+    const parts = dateValue.split("-").map(Number);
+
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return;
+
+    const eventDate = new Date(
+      parts[0],
+      parts[1] - 1,
+      parts[2]
+    );
+
+    // Check whether the supplied date is valid.
+    if (
+      eventDate.getFullYear() !== parts[0] ||
+      eventDate.getMonth() !== parts[1] - 1 ||
+      eventDate.getDate() !== parts[2]
+    ) {
+      return;
+    }
+
+    if (eventDate >= today) {
+      upcomingGrid.appendChild(card);
+    } else {
+      pastGrid.appendChild(card);
+    }
+
+  });
+
+
+  // Sort events by date.
+  // Upcoming: nearest event first.
+  // Past: most recent event first.
+
+  function sortCards(grid, ascending) {
+
+    const cards = Array.from(
+      grid.querySelectorAll(".event-card")
+    );
+
+    cards.sort(function (a, b) {
+
+      const dateA = a.dataset.eventDate;
+      const dateB = b.dataset.eventDate;
+
+      return ascending
+        ? dateA.localeCompare(dateB)
+        : dateB.localeCompare(dateA);
+
+    });
+
+    cards.forEach(function (card) {
+      grid.appendChild(card);
+    });
+
+  }
+
+  sortCards(upcomingGrid, true);
+  sortCards(pastGrid, false);
+
+
+  // Display empty messages when necessary.
+
+  upcomingEmpty.style.display =
+    upcomingGrid.querySelectorAll(".event-card").length === 0
+      ? "block"
+      : "none";
+
+  pastEmpty.style.display =
+    pastGrid.querySelectorAll(".event-card").length === 0
+      ? "block"
+      : "none";
+
+});
+</script>

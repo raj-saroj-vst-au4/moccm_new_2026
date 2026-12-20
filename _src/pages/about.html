@@ -2,22 +2,273 @@
 <!-- description: The vision of the Motilal Oswal Centre for Capital Markets at IIT Bombay, and the Innovation Engine that turns real-world problems into research, talent and technology. -->
 <!-- nav: about -->
 
+<style>
+/* ================================
+   VISION SECTION
+================================ */
+
+.vision-card {
+  position: relative;
+  padding: 38px 42px;
+  background: #f8f6f0;
+  border-left: 4px solid #b38b45;
+  border-radius: 4px 14px 14px 4px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.045);
+}
+
+.vision-card p {
+  font-size: 1.18rem;
+  line-height: 1.9;
+  color: #343434;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.vision-quote {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  line-height: 0.7;
+  color: #b38b45;
+  opacity: 0.85;
+}
+
+.vision-accent {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #b38b45;
+  margin-top: 22px;
+}
+
+
+
+/* =================================
+   MESSAGE FROM PIC
+================================= */
+
+.pic-section {
+  background: #fafafa;
+}
+
+.pic-message-card {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 38px;
+  align-items: center;
+  margin-top: 35px;
+  padding: 42px;
+  background: #fff;
+  border: 1px solid #eee9df;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.055);
+}
+
+/* Professor profile */
+
+.pic-profile {
+  text-align: center;
+  padding: 10px;
+}
+
+.pic-photo {
+  width: 175px;
+  height: 175px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 5px solid #f3eee4;
+  outline: 2px solid #b38b45;
+  margin-bottom: 20px;
+}
+
+.pic-profile h3 {
+  font-size: 1.08rem;
+  line-height: 1.5;
+  color: #252525;
+  margin: 0 0 8px;
+}
+
+.pic-profile p {
+  color: #a17b39;
+  font-weight: 600;
+  margin: 0 0 5px;
+  font-size: 0.9rem;
+}
+
+.pic-profile span {
+  color: #777;
+  font-size: 0.85rem;
+}
+
+/* Message content */
+
+.pic-message-content {
+  position: relative;
+  padding-left: 32px;
+  border-left: 1px solid #e8dfcf;
+}
+
+.message-quote {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 3.8rem;
+  line-height: 0.7;
+  color: #b38b45;
+  margin-bottom: 20px;
+}
+
+.pic-message-content p {
+  color: #505050;
+  font-size: 1rem;
+  line-height: 1.9;
+  margin: 0 0 16px;
+  text-align: left;
+  font-style: italic;
+}
+
+.closing-quote {
+  text-align: right;
+  margin: 8px 0 5px;
+}
+
+/* Signature */
+
+.pic-signature {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-top: 1px solid #eee9df;
+  padding-top: 17px;
+  margin-top: 12px;
+}
+
+.pic-signature strong {
+  color: #292929;
+  font-size: 0.98rem;
+}
+
+.pic-signature span {
+  color: #a17b39;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .pic-message-card {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 28px 22px;
+  }
+
+  .pic-profile {
+    padding-bottom: 22px;
+    border-bottom: 1px solid #eee9df;
+  }
+
+  .pic-photo {
+    width: 150px;
+    height: 150px;
+  }
+
+  .pic-message-content {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .pic-message-content p {
+    font-size: 0.95rem;
+  }
+}
+</style>
+
+
 <section class="page-head" aria-labelledby="page-title">
-  {{GRAPH}}
   <div class="wrap">
     <h1 id="page-title">About the Centre</h1>
-    <p>Industry-defined. Academia-led. Action-focused.</p>
+    <p>Academia-led. Research-driven. Industry-focused.</p>
   </div>
 </section>
 
-<section class="section" aria-labelledby="vision-title">
+<section class="section vision-section" aria-labelledby="vision-title">
   <div class="wrap split">
     <h2 id="vision-title">Vision</h2>
-    <p class="statement">India's premier innovation engine for Capital Markets: convening high-impact collaboration, delivering actionable research, and supplying future-ready talent to the global financial services industry.</p>
+
+    <div class="vision-card">
+      <!--<span class="vision-quote">“</span>-->
+      <p>
+        To be a national and global centre of excellence in financial
+        markets,advancing knowledge, innovation, and leadership for
+        the sustainable growth of the financial system.
+      </p>
+      <!--<span class="vision-accent">”</span>-->
+    </div>
   </div>
 </section>
 
-<section class="section section--paper" aria-labelledby="engine-title">
+
+<section class="section pic-section" aria-labelledby="pic-title">
+  <div class="wrap">
+    <h2 id="pic-title">Message from the Head, MOCCM</h2>
+
+    <div class="pic-message-card">
+
+      <!-- Professor Profile -->
+      <div class="pic-profile">
+        <img
+          src="motilal_images/web/sonti.jpg"
+          alt="Prof. S.V.D. Nageswara Rao"
+          class="pic-photo"
+          width="180"
+          height="180"
+          loading="lazy"
+          decoding="async"
+        >
+
+        <h3>Prof. S.V.D. Nageswara Rao</h3>
+        <span>Head, MOCCM</span>
+        </div>
+
+      <!-- Professor's Message -->
+      <div class="pic-message-content">
+
+        <span class="message-quote">“</span>
+
+        <p>
+          The long cherished dream of setting up a world class centre
+          for capital markets in the financial capital of India is
+          realized. I am very happy and privileged to lead the
+          Motilal Oswal Centre for Capital Markets.
+        </p>
+
+        <p>
+          The objective is to make the Centre a go to place for any
+          support in research, training, and policy formulation in
+          the areas of banking, financial markets, and insurance
+          in the country.
+        </p>
+
+        <p>
+          The Centre brings together academia, industry, regulators,
+          and government to foster knowledge, collaboration, and
+          innovation.
+        </p>
+
+        <span class="message-quote closing-quote">”</span>
+
+        <div class="pic-signature">
+          <!-- <strong>Prof. S.V.D. Nageswara Rao</strong> -->
+          </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--<section class="section section--paper" aria-labelledby="engine-title">
   <div class="wrap">
     <h2 id="engine-title">Innovation Engine</h2>
     <p class="lede">Four stages that feed one another. What the Centre returns in the last stage fuels the next round of innovation calls.</p>
@@ -48,34 +299,89 @@
       </li>
     </ol>
   </div>
-</section>
+</section>-->
 
 <section class="section" aria-labelledby="centre-title">
   <div class="wrap split">
     <h2 id="centre-title">The Centre</h2>
     <div class="prose-blocks">
       <div>
-        <h3>A shared resource base</h3>
+        <h3>Resources</h3>
         <p>The Centre will house all the required resources - expertise, data, analytical tools, software, use cases, simulations, etc. It will be the go-to place for any support in research, training, and policy formulation in the country.</p>
       </div>
       <div>
-        <h3>International collaboration</h3>
+        <h3>Collaborations</h3>
         <p>The Centre will enter into collaborative agreements with similar entities in other geographies for mutual benefit - faculty and student exchange, joint conferences/workshops, joint research projects, joint academic programmes, etc.</p>
       </div>
       <div>
-        <h3>Support for startups</h3>
+        <h3>Startups</h3>
         <p>The Centre will also encourage and promote startups in the emerging areas such as Fintech, AI/ML in Banking and Finance, Insuretech, Wealth Management, Regtech, Finance Apps, Financial Analytics, Blockchain, Digital Currency, etc.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="cta-band" aria-labelledby="cta-title">
+<!--<section class="cta-band" aria-labelledby="cta-title">
   <div class="wrap">
     <div>
       <h2 id="cta-title">Shape the Future of Finance</h2>
       <p>Join the MOCCM Consortium.</p>
     </div>
     <a class="btn btn--gold" href="contact.html">Contact the Centre</a>
+  </div>
+</section>-->
+<section class="section" id="advisory-board" aria-labelledby="board-title">
+  <div class="wrap">
+    <h2 id="board-title">Advisory Committee</h2>
+    <div class="people">
+      <article class="person">
+        <img src="motilal_images/web/uvbhandarkar.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Prof. Upendra V Bhandarkar</h3>
+        <p>Dean ACR, Convenor</p>
+        <p>IIT Bombay</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/sonti.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Prof. S.V.D. Nageswara Rao</h3>
+        <p>Head, MOCCM</p>
+        <p>IIT Bombay</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/vvarcharya.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Prof. Viral V. Acharya</h3>
+        <p>Stern School of Business, NYU</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/rvkelkar.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Prof. Ram V. Kelkar</h3>
+        <p>MD, Milliman</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/vagrawal.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Mr. Vaibhav Agrawal</h3>
+        <p>CIO, Motilal Oswal</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/akchauhan.avif" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Mr. Ashish Kumar Chauhan</h3>
+        <p>MD &amp; CEO, National Stock Exchange</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/hkbhanwala.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Dr. Harsh Kumar Bhanwala</h3>
+        <p>Chairman, Multi Commodity Exchange of India Limited (MCX)</p>
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/dgupta.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Prof. Dipak Gupta</h3>
+        <p>Co-PiC, MOCCM</p>
+        <p>Former MD &amp; CEO Kotak Mahindra Bank</p>        
+      </article>
+      <article class="person">
+        <img src="motilal_images/web/nchoksi.jpg" alt="Portrait of advisory committee member" width="480" height="600" loading="lazy">
+        <h3>Mr. Neeraj Choksi</h3>
+        <p>Founder, NJ Group</p>
+      </article>
+    </div>
   </div>
 </section>

@@ -1,0 +1,125 @@
+
+/* MOCCM Market Pulse polish */
+.market-pulse {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(232,198,92,.12), transparent 26%),
+    radial-gradient(circle at 90% 12%, rgba(37,103,123,.16), transparent 30%),
+    linear-gradient(135deg, #07192d 0%, #0d2745 45%, #11334f 100%);
+  border-top: 1px solid rgba(255,255,255,.05);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.market-pulse::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255,255,255,.02), transparent 30%, transparent 70%, rgba(255,255,255,.02));
+  pointer-events: none;
+}
+.market-pulse .wrap { position: relative; z-index: 1; }
+.market-pulse .market-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.market-pulse .market-head strong {
+  color: #fff;
+  letter-spacing: .14em;
+}
+.market-pulse #market-status {
+  color: rgba(255,255,255,.76) !important;
+  font-size: .95rem;
+}
+.market-pulse .market-tiles {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+  overflow: visible !important;
+  white-space: normal !important;
+  scrollbar-width: none;
+}
+.market-pulse .market-tiles::-webkit-scrollbar { display: none; }
+.market-pulse .market-tile {
+  position: relative;
+  overflow: hidden;
+  min-height: 126px;
+  border-radius: 20px;
+  padding: 16px 16px 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.06));
+  border: 1px solid rgba(255,255,255,.10);
+  box-shadow: 0 18px 40px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.05);
+  isolation: isolate;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.market-pulse .market-tile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(232,198,92,.35);
+  box-shadow: 0 24px 46px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.06);
+}
+.market-pulse .market-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: .22;
+  filter: saturate(.8) contrast(1.05);
+  z-index: -2;
+}
+.market-pulse .market-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(7,25,45,.90), rgba(12,42,70,.76) 48%, rgba(17,51,79,.88));
+  z-index: -1;
+}
+.market-pulse .market-tile > * { position: relative; z-index: 1; }
+.market-pulse .market-name {
+  display: block;
+  color: rgba(255,255,255,.86) !important;
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+.market-pulse [data-value] {
+  display: block;
+  margin-top: 10px;
+  color: #fff !important;
+  font: 800 clamp(1.15rem, 1.5vw, 1.4rem)/1.1 "Archivo", Arial, sans-serif;
+}
+.market-pulse [data-change] {
+  display: block;
+  margin-top: 6px;
+  color: rgba(255,255,255,.82) !important;
+  font-weight: 600;
+}
+.market-pulse [data-time] {
+  display: block;
+  margin-top: 5px;
+  color: rgba(255,255,255,.58) !important;
+  font-size: .8rem;
+}
+.market-pulse .market-tile.is-up [data-change] { color: #88eb9d !important; }
+.market-pulse .market-tile.is-down [data-change] { color: #ffb3b3 !important; }
+.market-pulse [data-quote="nifty50"]::before,
+.market-pulse [data-quote="banknifty"]::before,
+.market-pulse [data-quote="indiavix"]::before,
+.market-pulse [data-quote="niftynext50"]::before,
+.market-pulse [data-quote="giftnifty"]::before {
+  background-image: url('../motilal_images/nse_bldg.webp');
+}
+.market-pulse [data-quote="sensex"]::before {
+  background-image: url('../motilal_images/nse_bldg.webp');
+}
+@media (max-width: 1180px) {
+  .market-pulse .market-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .market-pulse .market-head { flex-direction: column; align-items: flex-start; }
+  .market-pulse .market-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .market-pulse .market-tiles { grid-template-columns: 1fr; }
+}

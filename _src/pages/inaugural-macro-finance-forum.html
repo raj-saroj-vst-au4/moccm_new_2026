@@ -1,0 +1,545 @@
+<!-- title: Inaugural Macro-Finance Forum - MOCCM, IIT Bombay -->
+<!-- description: The Gross vs Net FDI Divergence in India – Causes, Consequences, and Remedies. -->
+<!-- nav: news-events -->
+
+<style>
+        :root {
+            --navy: #102b46;
+            --gold: #c6a45c;
+            --light: #f5f6f8;
+            --text: #263445;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+.event-detail {
+            font-family: Arial, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* EVENT HEADER */
+
+        .event-header {
+            background: var(--navy);
+            color: white;
+            padding: 65px 8%;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        .event-header .category {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .event-header h1 {
+    max-width: 1000px;
+    margin: 18px auto;
+    font-size: clamp(27px, 4vw, 42px);
+    line-height: 1.35;
+    color: #ffffff;
+}
+
+        .event-date {
+            display: block;
+            margin-top: 18px;
+            color: #e2e8f0;
+            font-size: 16px;
+        }
+
+        .event-subtitle {
+            max-width: 800px;
+            margin: 15px auto 0;
+            color: #e2e8f0;
+            font-size: 17px;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 25px;
+        }
+
+        .event-entry {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.06);
+        }
+
+        .event-entry p {
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        .event-entry strong {
+            color: var(--navy);
+        }
+
+        /* HEADINGS */
+
+        .event-entry h3 {
+            color: var(--navy);
+            font-size: 27px;
+            line-height: 1.4;
+            margin: 15px 0 20px;
+        }
+
+        .event-entry h4 {
+            color: var(--navy);
+            font-size: 22px;
+            margin: 35px 0 20px;
+            padding-left: 13px;
+            border-left: 4px solid var(--gold);
+            line-height: 1.4;
+        }
+
+        /* EVENT IMAGES */
+
+        .event-feature-image {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .event-feature-image img {
+            display: block;
+            width: 100%;
+            max-height: 550px;
+            object-fit: cover;
+            border-radius: 9px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.10);
+        }
+
+        .event-feature-image figcaption {
+            margin-top: 10px;
+            color: #667085;
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        /* SPEAKER LIST */
+
+        .event-entry ul {
+            padding-left: 25px;
+            margin: 15px 0 25px;
+        }
+
+        .event-entry li {
+            margin-bottom: 12px;
+            padding-left: 5px;
+        }
+
+        /* DISCUSSION SECTIONS */
+
+        .event-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin: 35px 0;
+            padding: 25px;
+            background: #f8f9fb;
+            border-radius: 10px;
+            border: 1px solid #e8ebef;
+        }
+
+        .event-section.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .event-section-content {
+            flex: 1.4;
+            min-width: 0;
+        }
+
+        .event-section-content h4 {
+            margin-top: 0;
+            font-size: 21px;
+        }
+
+        .event-section-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .event-section-photo {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .event-section-photo img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+
+        /* DIVIDER */
+
+        .event-divider {
+            height: 2px;
+            background: linear-gradient(
+                to right,
+                var(--gold),
+                transparent
+            );
+            margin: 45px 0;
+        }
+
+        /* BACK BUTTON */
+
+        .back-link {
+            display: inline-block;
+            margin: 35px 0 10px;
+            padding: 11px 22px;
+            background: var(--navy);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background .3s, color .3s;
+        }
+
+        .back-link:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* FOOTER */
+
+.event-detail footer {
+            text-align: center;
+            background: var(--navy);
+            color: white;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 750px) {
+
+            .event-entry {
+                padding: 25px;
+            }
+
+            .event-section,
+            .event-section.reverse {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px;
+            }
+
+            .event-section-photo img {
+                height: auto;
+                max-height: 350px;
+            }
+
+            .event-feature-image img {
+                max-height: 350px;
+            }
+
+            .event-entry h3 {
+                font-size: 23px;
+            }
+
+            .event-entry h4 {
+                font-size: 20px;
+            }
+        }
+
+        @media(max-width: 480px) {
+
+            .event-header {
+                padding: 45px 6%;
+            }
+
+            .container {
+                padding: 0 12px;
+                margin: 25px auto;
+            }
+
+            .event-entry {
+                padding: 18px;
+            }
+
+            .event-entry p {
+                text-align: left;
+            }
+
+            .event-section {
+                padding: 15px;
+            }
+
+            .event-feature-image img {
+                max-height: 260px;
+            }
+        }
+
+    </style>
+<div class="event-detail">
+
+<!-- EVENT HEADER -->
+<header class="event-header">
+<div class="category">Macro-Finance Forum</div>
+<h1>
+        Inaugural Macro-Finance Forum:
+        The Gross vs Net FDI Divergence in India –
+        Causes, Consequences, and Remedies
+    </h1>
+<div class="event-date">21 August 2026</div>
+<p class="event-subtitle">
+        Understanding India's changing FDI flows through the perspectives
+        of leading economists, policymakers and financial market experts.
+    </p>
+</header>
+<div class="container">
+<article class="event-entry" id="event1">
+<span class="event-date" style="color:var(--gold); font-weight:bold;">
+        21 August 2026
+    </span>
+<h3>
+        Inaugural Macro-Finance Forum: The Gross vs Net FDI Divergence
+        in India – Causes, Consequences, and Remedies
+    </h3>
+<p>
+        What happens when a country attracts substantial foreign investment,
+        but a significant portion of that capital flows back out? And what does
+        this mean for its currency, financial stability and long-term economic growth?
+    </p>
+<p>
+        These questions formed the centrepiece of the
+        <strong>Inaugural Macro-Finance Forum</strong>, organised by the
+        Motilal Oswal Centre for Capital Markets (MOCCM), IIT Bombay,
+        on 21 August 2026.
+    </p>
+<p>
+        Themed <strong>“The Gross vs Net FDI Divergence in India:
+        Causes, Consequences, and Remedies,”</strong> the forum brought
+        together distinguished voices from economics, monetary policy
+        and financial markets to examine the changing dynamics of India's
+        foreign capital flows and their implications for the country's
+        economic future.
+    </p>
+<!-- MAIN EVENT IMAGE 1 -->
+<figure class="event-feature-image">
+<img alt="Inaugural Macro-Finance Forum at IIT Bombay" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-01.webp"/>
+<figcaption>
+            Inaugural Macro-Finance Forum – MOCCM, IIT Bombay
+        </figcaption>
+</figure>
+<figure class="event-feature-image">
+<img alt="Speakers and participants at the Macro-Finance Forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-02.webp"/>
+</figure>
+<p>The discussions featured:</p>
+<ul>
+<li>
+<strong>Dr. Sajjid Chinoy</strong>, Chief India Economist,
+            J.P. Morgan and Member of the Economic Advisory Council
+            to the Prime Minister
+        </li>
+<li>
+<strong>Mr. Neelkanth Mishra</strong>, Executive Director,
+            World Bank Group, Chief Economist, Axis Bank and Head of
+            Global Research, Axis Capital
+        </li>
+<li>
+<strong>Dr. Viral Acharya</strong>, C.V. Starr Professor
+            of Economics, NYU Stern School of Business and former
+            Deputy Governor, Reserve Bank of India
+        </li>
+<li>
+<strong>Mr. Gopalaraman Padmanabhan</strong>,
+            Former Executive Director, Reserve Bank of India
+        </li>
+</ul>
+<figure class="event-feature-image">
+<img alt="Macro-Finance Forum speakers" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-04.webp"/>
+</figure>
+<!-- KEY DISCUSSIONS -->
+<h4>Key Discussions and Perspectives</h4>
+<!-- DISCUSSION 1 -->
+<div class="event-section">
+<div class="event-section-content">
+<h4>
+                1. Understanding India's Changing Capital Flow Dynamics
+            </h4>
+<p>
+<strong>Mr. Neelkanth Mishra</strong> examined the evolving
+                global and domestic capital landscape, highlighting the
+                impact of a higher global cost of capital, growing outbound
+                investments and the changing financial position of Indian
+                corporates.
+            </p>
+<p>
+                He emphasised the importance of deeper reforms and stronger
+                domestic capital markets to attract investment at sustainable
+                and competitive costs.
+            </p>
+<p>
+                The discussion also explored the role of equity risk capital,
+                entrepreneurship and AI in shaping India's position in
+                global financial markets.
+            </p>
+<p>
+                The interactive discussion was moderated by
+                <strong>Mr. Ved Beloskar</strong>, Assistant Professor –
+                Accounting and Finance, IIT Bombay.
+            </p>
+</div>
+<figure class="event-section-photo">
+<img alt="Mr. Neelkanth Mishra speaking at the forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-03.webp"/>
+</figure>
+</div>
+<!-- DISCUSSION 2 -->
+<div class="event-section reverse">
+<div class="event-section-content">
+<h4>
+                2. Policy Consistency and India's Investment Competitiveness
+            </h4>
+<p>
+<strong>Mr. Gopalaraman Padmanabhan</strong> highlighted
+                the importance of policy consistency and transparency
+                in influencing international investment decisions.
+            </p>
+<p>
+                As global investors evaluate opportunities across multiple
+                countries, predictable policies and a stable regulatory
+                environment play an important role in determining where
+                capital is deployed.
+            </p>
+<p>
+                His address examined India's competitiveness in attracting
+                and retaining foreign investment, followed by an interactive
+                discussion moderated by
+                <strong>Mr. Rishi Bal</strong>, CEO, BharatGen.
+            </p>
+</div>
+<figure class="event-section-photo">
+<img alt="Mr. Gopalaraman Padmanabhan addressing the forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-05.webp"/>
+</figure>
+</div>
+<!-- DISCUSSION 3 -->
+<div class="event-section">
+<div class="event-section-content">
+<h4>
+                3. AI, Innovation and the Next Phase of Global Capital Inflows
+            </h4>
+<p>
+<strong>Dr. Viral Acharya</strong> explored the growing
+                relationship between artificial intelligence, productivity
+                and global investment flows.
+            </p>
+<p>
+                He highlighted how increasing investments in the AI
+                ecosystem are influencing capital allocation and creating
+                new opportunities for countries with strong innovation
+                capabilities.
+            </p>
+<p>
+                For India, he emphasised the importance of moving beyond
+                cost and talent advantages towards building stronger
+                capabilities in research and development, innovation and AI.
+            </p>
+<p>
+                The session was followed by a discussion moderated by
+                <strong>Prof. D. Manjunath</strong>, Head, Centre for
+                Machine Intelligence and Data Science (C-MInDS), IIT Bombay.
+            </p>
+</div>
+<figure class="event-section-photo">
+<img alt="Dr. Viral Acharya speaking at the Macro-Finance Forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-07.webp"/>
+</figure>
+</div>
+<!-- DISCUSSION 4 -->
+<div class="event-section reverse">
+<div class="event-section-content">
+<h4>
+                4. The Rupee, FDI and India's External Sector Challenges
+            </h4>
+<p>
+<strong>Dr. Sajjid Chinoy</strong> examined the pressures
+                on the Indian rupee and the role of weaker capital flows,
+                particularly FDI, in shaping the country's external
+                sector position.
+            </p>
+<p>
+                He highlighted the limitations of relying primarily on
+                exchange rate depreciation to address imbalances and
+                emphasised the need to strengthen India's structural
+                competitiveness, attract more investment-driven FDI and
+                integrate more deeply into global value chains.
+            </p>
+<p>
+                The session included an engaging Q&amp;A moderated by
+                <strong>Prof. Rohan Chinchwadkar</strong>, Associate
+                Professor of Finance, IIT Bombay.
+            </p>
+<p>
+                The discussion covered issues such as gold imports,
+                services exports, Global Capability Centres (GCCs),
+                China+1, energy security and India's long-term competitiveness.
+            </p>
+</div>
+<figure class="event-section-photo">
+<img alt="Dr. Sajjid Chinoy discussing India's external sector" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-09.webp"/>
+</figure>
+</div>
+<!-- PANEL DISCUSSION IMAGE -->
+<figure class="event-feature-image">
+<img alt="Panel discussion at the Macro-Finance Forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-08.webp"/>
+</figure>
+<div class="event-divider"></div>
+<!-- CONCLUSION -->
+<h4>Bringing Policy, Research and Markets Together</h4>
+<p>
+        The inaugural Macro-Finance Forum created a platform for meaningful
+        dialogue between economists, policymakers, financial market
+        practitioners, researchers and the academic community.
+    </p>
+<p>
+        By examining India's capital flows from multiple perspectives,
+        the discussions highlighted that attracting foreign investment
+        is only one part of the larger challenge. Building an environment
+        that encourages long-term investment, strengthens domestic
+        financial markets and improves India's global competitiveness
+        is equally important.
+    </p>
+<figure class="event-feature-image">
+<img alt="Participants at the Inaugural Macro-Finance Forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-06.webp"/>
+</figure>
+<p>
+        Through the Macro-Finance Forum, MOCCM aims to foster informed
+        conversations on important macroeconomic and financial questions,
+        bringing academic research, policy perspectives and industry
+        experience together.
+    </p>
+<p>
+        The forum was supported by <strong>Finance Club, IIT Bombay</strong>,
+        and <strong>Investment Team IIT Bombay</strong>, whose contributions
+        helped make the inaugural edition possible.
+    </p>
+<figure class="event-feature-image">
+<img alt="Group photograph from the Macro-Finance Forum" loading="lazy" src="motilal_images/events/macro-finance-forum/macro-10.webp"/>
+</figure>
+</article>
+<!-- BACK TO EVENTS -->
+<a class="back-link" href="news-events.html">
+    ← Back to All Events
+</a>
+</div>
+<!-- FOOTER -->
+<footer>
+    © MOCCM | IIT Bombay
+</footer>
+
+</div>

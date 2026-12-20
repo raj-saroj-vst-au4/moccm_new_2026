@@ -1,0 +1,124 @@
+<!-- title: Student Research Proposals — MOCCM, IIT Bombay -->
+<!-- description: Submit a research proposal or expression of interest for MOCCM review. -->
+<!-- nav: research -->
+
+<section class="portal-hero">
+  <div class="portal-wrap">
+    <p class="portal-kicker">Student research / Collaborate</p>
+    <h1>Turn curiosity into research.</h1>
+    <p>Share a research idea, or express interest in an ongoing MOCCM project. Tell us what you want to investigate and how you would approach it.</p>
+    <div class="portal-actions">
+      <a class="portal-button secondary" href="research.html#projects">Explore ongoing projects ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="portal-band">
+  <div class="portal-wrap portal-grid" style="grid-template-columns: minmax(0,2fr) minmax(0,1fr)">
+    <article class="portal-card">
+      <p class="portal-kicker">Research proposal</p>
+      <h2>Submit your idea</h2>
+      <p>All starred fields are required. Submit text only; do not include confidential or third-party personal data.</p>
+
+      <form id="student-proposal-form" method="post" action="/student-proposal-submit">
+        <div class="portal-honeypot" aria-hidden="true">
+          <label for="website">Leave blank</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div>
+          <label for="full_name">Full name *</label>
+          <input id="full_name" name="full_name" required maxlength="150" autocomplete="name">
+        </div>
+
+        <div>
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" required maxlength="254" autocomplete="email">
+        </div>
+
+        <div>
+          <label for="institution">Institution *</label>
+          <input id="institution" name="institution" maxlength="200" required autocomplete="organization">
+        </div>
+
+        <div>
+          <label for="program">Degree / year *</label>
+          <input id="program" name="program" required maxlength="100" placeholder="e.g. B.Tech, third year">
+        </div>
+
+        <div class="full">
+          <label for="project">Research project *</label>
+          <select id="project" name="project" required>
+            <option value="open">Independent research proposal</option>
+            <option value="impact-investing">Explainable impact investing — Prof. Varadraj Bapat</option>
+            <option value="agentic-ai">Agentic AI for mutual funds — Prof. Ved Beloskar</option>
+          </select>
+        </div>
+
+        <div class="full">
+          <label for="faculty">Preferred investigator (optional)</label>
+          <input id="faculty" name="faculty" maxlength="200" placeholder="Name or research area">
+        </div>
+
+        <div class="full">
+          <label for="title">Proposed title *</label>
+          <input id="title" name="title" required maxlength="250">
+        </div>
+
+        <div class="full">
+          <label for="abstract">Research problem and objectives *</label>
+          <textarea id="abstract" name="abstract" required maxlength="10000" placeholder="What problem are you trying to solve? Why does it matter?"></textarea>
+        </div>
+
+        <div class="full">
+          <label for="methodology">Proposed methodology and data *</label>
+          <textarea id="methodology" name="methodology" required maxlength="10000" placeholder="Research design, possible data sources, methods and limitations"></textarea>
+        </div>
+
+        <div class="full">
+          <label for="skills">Relevant skills or experience (optional)</label>
+          <textarea id="skills" name="skills" maxlength="2000" placeholder="Programming, statistics, finance, literature review, etc."></textarea>
+        </div>
+
+        <label class="full consent">
+          <input type="checkbox" name="consent" value="yes" required>
+          <span>I consent to MOCCM storing and reviewing this information and contacting me about my proposal. I understand submission does not guarantee acceptance or supervision. *</span>
+        </label>
+
+        <div class="full">
+          <button class="portal-button" type="submit">Submit proposal ↗</button>
+          <p id="proposal-status" class="portal-status" role="status" aria-live="polite" hidden></p>
+        </div>
+      </form>
+    </article>
+
+    <aside class="portal-card">
+      <p class="portal-kicker">Before submitting</p>
+      <h2>What makes a good proposal?</h2>
+      <ul>
+        <li>A clearly defined financial-market research question</li>
+        <li>Relevant literature or context</li>
+        <li>A feasible methodology and data plan</li>
+        <li>Awareness of limitations and ethical concerns</li>
+      </ul>
+
+      <hr>
+
+      <h3>What happens next?</h3>
+      <p>Your proposal will be saved for the Centre to review. Review and response are subject to the Centre’s process.</p>
+      <p>For questions or requests about your submitted data, contact <a href="mailto:office.ccm@iitb.ac.in">office.ccm@iitb.ac.in</a>.</p>
+      <p class="portal-note">This proposal portal is not an official PhD admission application. Follow the published admissions process for formal applications.</p>
+    </aside>
+  </div>
+</section>
+<script>
+  const proposalStatus = document.getElementById("proposal-status");
+  const proposalResult = new URLSearchParams(window.location.search).get("proposal");
+  if (proposalStatus && proposalResult) {
+    proposalStatus.hidden = false;
+    proposalStatus.style.display = "block";
+    proposalStatus.textContent = proposalResult === "saved"
+      ? "Your proposal has been received and saved. Thank you."
+      : "We could not save your proposal. Please check the required fields and try again.";
+  }
+</script>

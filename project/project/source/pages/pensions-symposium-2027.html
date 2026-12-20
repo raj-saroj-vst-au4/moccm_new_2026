@@ -1,0 +1,397 @@
+<!-- title: From Savings to Security - MOCCM, IIT Bombay -->
+<!-- description: Symposium on Rethinking India's Pension System | 15 January 2027 -->
+<!-- nav: news-events -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From Savings to Security | MOCCM, IIT Bombay</title>
+  <meta name="description" content="MOCCM Symposium on From Savings to Security: Rethinking India's Pension System, 15 January 2027, IIT Bombay.">
+
+  <style>
+    :root {
+      --primary: #102f50;
+      --secondary: #174c79;
+      --accent: #c49a48;
+      --light: #f4f7fa;
+      --text: #283747;
+      --muted: #687888;
+      --white: #ffffff;
+      --border: #e1e7ed;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+    a { text-decoration: none; color: inherit; }
+    .conference-hero {
+      background: linear-gradient(120deg, rgba(8,30,52,.98), rgba(20,69,108,.95));
+      color: white;
+      padding: 82px 20px 88px;
+      text-align: center;
+    }
+    .hero-container { max-width: 1050px; margin: auto; }
+    .conference-label {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,.4);
+      padding: 6px 18px;
+      border-radius: 30px;
+      font-size: 13px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .conference-hero h1 {
+      max-width: 980px;
+      margin: 0 auto 16px;
+      font-size: clamp(30px, 5vw, 49px);
+      line-height: 1.2;
+      color: #fff;
+    }
+    .conference-hero h2 {
+      color: #e5c37d;
+      font-size: clamp(19px, 3vw, 26px);
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    .hero-organizer { font-size: 16px; color: #e0e8f0; margin-top: 5px; }
+    .hero-date {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 11px 26px;
+      border-radius: 5px;
+      background: var(--accent);
+      color: #172c40;
+      font-weight: 700;
+      font-size: 17px;
+    }
+    .hero-venue { margin-top: 13px; color: #e0e8f0; font-size: 15px; }
+    .section-container { max-width: 1150px; padding: 62px 25px; margin: auto; }
+    .section-heading { text-align: center; margin-bottom: 34px; }
+    .section-heading h2 { color: var(--primary); font-size: clamp(24px, 3vw, 30px); margin-bottom: 9px; }
+    .section-heading span { display: block; width: 65px; height: 3px; background: var(--accent); margin: 13px auto; }
+    .section-heading p { color: var(--muted); }
+    .conference-details, .aim-section, .programme-section, .registration-section, .lab-section { background: var(--light); }
+    .details-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .detail-card {
+      background: white; padding: 25px 20px; text-align: center; border-radius: 8px;
+      border-bottom: 3px solid var(--accent); box-shadow: 0 4px 18px rgba(0,0,0,.05);
+    }
+    .detail-icon { font-size: 27px; margin-bottom: 8px; }
+    .detail-card h3 { color: var(--primary); font-size: 17px; margin-bottom: 7px; }
+    .detail-card p { font-size: 15px; color: var(--muted); }
+    .about-content { max-width: 960px; margin: auto; font-size: 16px; text-align: justify; }
+    .about-content p { margin-bottom: 16px; }
+    .aim-content { max-width: 950px; margin: auto; text-align: left; }
+    .aim-list { max-width: 850px; margin: 22px 0 0; text-align: left; padding-left: 24px; }
+    .aim-list li { padding: 5px 0; }
+    .programme-wrap, .table-wrapper { overflow-x: auto; max-width: 1000px; margin: auto; background: white; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.05); }
+    .programme-table { width: 100%; border-collapse: collapse; min-width: 560px; }
+    .programme-table .time-column { white-space: nowrap; width: 1%; }
+    .programme-table th, .registration-table th { background: var(--primary); color: white; padding: 15px; text-align: left; font-size: 14px; }
+    .programme-table td, .registration-table td { padding: 14px 15px; border-bottom: 1px solid #e5e9ed; font-size: 14px; vertical-align: top; }
+    .programme-table tr:last-child td, .registration-table tr:last-child td { border-bottom: 0; }
+    .programme-table tbody tr:hover, .registration-table tbody tr:hover { background: #f7f9fb; }
+    .themes-grid, .tracks-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .theme-card, .track-card {
+      border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+      background: white; box-shadow: 0 4px 15px rgba(0,0,0,.04);
+    }
+    .theme-card h3, .track-card h3 { background: var(--primary); color: white; padding: 15px 19px; font-size: 17px; line-height: 1.4; }
+    .theme-card .inner, .track-card ul { padding: 18px 22px; }
+    .theme-card p { font-size: 14px; margin-bottom: 9px; }
+    .theme-card .question { color: var(--muted); font-style: italic; }
+    .track-card ul { list-style: none; }
+    .track-card li { position: relative; padding: 5px 0 5px 20px; font-size: 14px; }
+    .track-card li::before { content: "›"; position: absolute; left: 0; color: var(--accent); font-weight: bold; font-size: 21px; top: 0; }
+    .lab-card { max-width: 950px; margin: 0 auto 16px; background: white; border-left: 4px solid var(--accent); border-radius: 6px; padding: 20px 23px; box-shadow: 0 3px 12px rgba(0,0,0,.04); }
+    .lab-card h3 { color: var(--primary); margin-bottom: 6px; }
+    .lab-card p { margin-top: 5px; font-size: 15px; }
+    .speaker-block { max-width: 950px; margin: auto; }
+    .speaker-block h3 { color: var(--primary); margin: 22px 0 8px; font-size: 19px; }
+    .speaker-block p { margin: 7px 0; }
+    .speaker-block ul { padding-left: 24px; margin: 7px 0 15px; }
+    .submission-note { background: #fff8e9; border-left: 4px solid var(--accent); padding: 18px 20px; border-radius: 5px; max-width: 950px; margin: 25px auto 0; }
+    .registration-intro { text-align: center; max-width: 760px; margin: 0 auto 25px; color: var(--muted); }
+    .registration-form { max-width: 760px; margin: auto; background: white; padding: 30px; border-radius: 9px; box-shadow: 0 4px 20px rgba(0,0,0,.06); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .form-field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-field.full { grid-column: 1 / -1; }
+    .form-field label { font-weight: 600; color: var(--primary); font-size: 14px; }
+    .form-field input {
+      width: 100%; border: 1px solid #cfd8e1; border-radius: 5px; padding: 12px 13px;
+      font: inherit; font-size: 15px; color: var(--text); background: #fff;
+    }
+    .form-field input:focus { outline: 2px solid rgba(23,76,121,.18); border-color: var(--secondary); }
+    .required { color: #a33; }
+    .submit-button {
+      border: 0; border-radius: 5px; background: var(--primary); color: white;
+      padding: 13px 25px; font: inherit; font-weight: 700; cursor: pointer;
+      transition: background .2s ease;
+    }
+    .submit-button:hover { background: var(--secondary); }
+    .submit-button:disabled { opacity: .65; cursor: wait; }
+    .form-status { display: none; margin-top: 18px; padding: 14px 16px; border-radius: 5px; }
+    .form-status.success { display: block; color: #155724; background: #e8f5eb; border: 1px solid #b9dfc2; }
+    .form-status.error { display: block; color: #842029; background: #f8d7da; border: 1px solid #f1aeb5; }
+    .form-help { color: var(--muted); font-size: 13px; margin-top: 13px; }
+    .conference-footer { background: #0b233a; color: white; padding: 35px 20px; text-align: center; }
+    .conference-footer h3 { font-size: 20px; margin-bottom: 8px; }
+    .conference-footer p { color: #c5d0db; font-size: 14px; }
+    .back-link { display: inline-block; margin-top: 20px; color: #e5c37d; font-weight: 600; }
+    .back-link:hover { text-decoration: underline; }
+    @media (max-width: 768px) {
+      .conference-hero { padding: 60px 18px; }
+      .details-grid, .themes-grid, .tracks-grid, .form-grid { grid-template-columns: 1fr; }
+      .section-container { padding: 46px 18px; }
+      .registration-form { padding: 22px 18px; }
+      .form-field.full { grid-column: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="conference-hero">
+    <div class="hero-container">
+      <span class="conference-label">MOCCM Symposium · IIT Bombay</span>
+      <h1>From Savings to Security</h1>
+      <h2>Rethinking India’s Pension System</h2>
+    </div>
+  </header>
+
+  <section class="conference-details">
+    <div class="section-container">
+      <div class="details-grid">
+        <div class="detail-card">
+          <div class="detail-icon">📅</div>
+          <h3>Symposium Date</h3>
+          <p>15 January 2027</p>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">📍</div>
+          <h3>Venue</h3>
+          <p>EMBA Classroom, 4th Floor, SJMSOM, IIT Bombay</p>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">🎓</div>
+          <h3>Organiser</h3>
+          <p>Motilal Oswal Centre for Capital Markets (MOCCM), IIT Bombay</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-container">
+      <div class="section-heading"><h2>About the Symposium</h2><span></span></div>
+      <div class="about-content">
+        <p>India stands at a demographic turning point. The young workforce of today will, within a generation, become one of the world’s largest elderly populations. Yet only a small share of household savings currently flows into dedicated retirement assets, and formal pension coverage remains thin and concentrated among government and organised-sector employees. Gig, platform and informal workers, who make up the bulk of the labour force, largely sit outside any structured scheme.</p>
+        <p>The system itself is fragmented across the EPFO/EPS, the NPS, the Atal Pension Yojana, the PPF and insurance annuities, with weak portability between them. As the first NPS cohorts near retirement, attention is shifting from accumulation to the payout phase: how a lifetime of saving is converted into dependable, lifelong income. Building a resilient pension system is therefore central to the national goal of a Viksit Bharat by 2047.</p>
+        <p>This symposium, convened by the Motilal Oswal Centre for Capital Markets (MOCCM) at IIT Bombay, brings together academicians, research scholars and practitioners such as regulators, pension fund managers, actuaries, insurers and pension-tech innovators. It examines these questions through the combined lens of capital markets, finance and economics, with an objective to inform market design and public policy. Beyond research presentations and a panel discussion, the symposium aims to seed a concrete and collaborative research agenda on Indian pensions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="aim-section">
+    <div class="section-container">
+      <div class="section-heading"><h2>Objectives of the Symposium</h2><span></span></div>
+      <div class="aim-content">
+        <p>The symposium aims to:</p>
+        <ul class="aim-list">
+          <li>Surface rigorous, India-focused evidence to inform pension policy and practice.</li>
+          <li>Bridge the academia–practitioner divide and build durable research collaborations.</li>
+          <li>Define open research questions and datasets where MOCCM can add value.</li>
+        </ul>
+        <p style="margin-top:22px"><strong>Audience:</strong> Academicians, research scholars and practitioners across the pensions, asset-management, insurance, actuarial, regulatory and pension-tech communities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="programme-section">
+    <div class="section-container">
+      <div class="section-heading">
+        <h2>Programme at a Glance</h2><span></span>
+        <p>15 January 2027 · Schedule as outlined in the symposium proposal</p>
+      </div>
+      <div class="programme-wrap">
+        <table class="programme-table">
+          <thead><tr><th class="time-column">Time</th><th>Session</th></tr></thead>
+          <tbody>
+            <tr><td class="time-column">9:00 –9:45 am</td><td>Registration and Welcome</td></tr>
+            <tr><td class="time-column">9:45 –10:30 am</td><td>Keynote: “Building Retirement Security for a Viksit Bharat: Priorities for Policy, Practice and Research”</td></tr>
+            <tr><td class="time-column">10:30 –11:30 am</td><td>CEO panel: “Building a Pension Society: Coverage, Capital and Trust”</td></tr>
+            <tr><td class="time-column">11:30 –11:50 am</td><td>Tea break</td></tr>
+            <tr><td class="time-column">11:50 –13:00 pm</td><td>Research session: “Evidence for Pension Policy”</td></tr>
+            <tr><td class="time-column">13:00 –14:00 pm</td><td>Networking lunch</td></tr>
+            <tr><td class="time-column">14:00 –15:00 pm</td><td>Panel: “From Accumulation to Income: Evolution of India’s Retirement Payout System”</td></tr>
+            <tr><td class="time-column">15:00 –16:00 pm</td><td>Research Agenda Lab</td></tr>
+            <tr><td class="time-column">16:00 pm</td><td>Concluding remarks</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <div class="section-container">
+      <div class="section-heading">
+        <h2>Call for Papers</h2><span></span>
+        <p>Extended abstracts (up to 1,000 words) or full papers are invited. Submissions may be empirical, theoretical or policy-oriented.</p>
+      </div>
+      <div class="themes-grid">
+        <article class="theme-card"><h3>1. Pension Fund Investments and Capital Markets</h3><div class="inner"><p>Asset allocation and the shift to higher equity, pension flows and market depth, ownership concentration, herding and stewardship, proxy voting and ESG integration.</p><p class="question">Illustrative questions: How do rising pension allocations affect liquidity and price discovery in Indian markets? What is the stewardship footprint of pension funds?</p></div></article>
+        <article class="theme-card"><h3>2. Pension Fund Scheme Design, Choices and Defaults</h3><div class="inner"><p>How subscribers choose among multiple pension schemes; choice overload, lifecycle defaults and glide paths.</p><p class="question">Illustrative questions: Do additional scheme and fund choices improve or worsen outcomes? How well do lifecycle defaults serve Indian subscribers?</p></div></article>
+        <article class="theme-card"><h3>3. Informal Sector and Financial Inclusion</h3><div class="inner"><p>Extending coverage to gig, platform and informal workers, persistence of the Atal Pension Yojana, the gender pension gap and the effect of career breaks.</p><p class="question">Illustrative questions: What raises enrolment and sustained contribution among non-salaried workers? How large is the gender pension gap, and what drives it?</p></div></article>
+        <article class="theme-card"><h3>4. Behaviour, Nudges and Pension-Tech</h3><div class="inner"><p>Auto-enrolment and nudge experiments in the Indian context, digital onboarding, trust and persistence, engagement and the role of intermediaries and fintech platforms.</p><p class="question">Illustrative questions: Which nudges actually shift contribution behaviour in India? Does digital onboarding improve persistence?</p></div></article>
+        <article class="theme-card"><h3>5. System Architecture, Fiscal Sustainability and Policy Comparisons</h3><div class="inner"><p>Fragmentation across EPFO/EPS, NPS, PPF and insurance annuities, the welfare cost of weak portability, long-term sustainability of state pension liabilities, and lessons from other economies.</p><p class="question">Illustrative questions: What is the welfare cost of weak portability? How do design choices affect long-term fiscal sustainability?</p></div></article>
+        <article class="theme-card"><h3>6. Decumulation, Annuities, Guarantees and Longevity Risk</h3><div class="inner"><p>Converting corpus into income; annuity-market design and pricing, systematic-withdrawal and drawdown strategies, minimum-return and capital-protection products, longevity, mortality and inflation risk.</p><p class="question">Illustrative questions: Why is India’s annuity market thin, and how can it deepen? What do guarantees cost, and who should bear that cost?</p></div></article>
+        <article class="theme-card"><h3>7. Measurement, Data and Pension Analytics</h3><div class="inner"><p>Measuring household retirement saving and adequacy (replacement rates), administrative NPS/EPFO micro-data, valuing pension liabilities, and AI/ML applications in pensions.</p><p class="question">Illustrative questions: How should retirement adequacy be measured in India? What can administrative data reveal about contribution patterns?</p></div></article>
+        <article class="theme-card"><h3>8. Public-Sector Pensions and the Defined Benefit to Defined Contribution Transition</h3><div class="inner"><p>The OPS/NPS/UPS debate, the design and incentives of the Unified Pension Scheme, state pension liabilities and intergenerational equity.</p><p class="question">Illustrative questions: How do UPS guarantees reshape incentives and fiscal risk? What is a viable transition path for state liabilities?</p></div></article>
+      </div>
+      <div class="submission-note">
+        <strong>Submission deadline:</strong> 20 December 2026<br>
+        <strong>Notification to selected authors:</strong> 28 December 2026<br>
+        <strong>Submission email:</strong> The proposal currently lists the address as “xxx”. Please replace this placeholder with the confirmed MOCCM submission email before publishing. Selected papers will be presented in the Research Session.
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-section">
+    <div class="section-container">
+      <div class="section-heading"><h2>Research Agenda Lab</h2><span></span><p>Three parallel focus group discussions, each co-chaired by an academician and a practitioner.</p></div>
+      <div class="lab-card">
+        <h3>FGD 1: Pension Capital and Indian Markets</h3>
+        <p><strong>Co-chairs:</strong> A finance academician + a pension fund CIO.</p>
+        <p><strong>Guiding question:</strong> As pension assets grow, how do they shape asset allocation, market depth and stewardship, and how should they be invested over a 30-year horizon?</p>
+      </div>
+      <div class="lab-card">
+        <h3>FGD 2: Reaching the Uncovered — Gig, Platform and Informal Workers</h3>
+        <p><strong>Co-chairs:</strong> A development/labour economist + Pension Box founders.</p>
+        <p><strong>Guiding question:</strong> What product, technology and policy designs actually get non-salaried workers to enrol and keep contributing?</p>
+      </div>
+      <div class="lab-card">
+        <h3>FGD 3: Net Outcomes to Subscribers — Fees, Guarantees and the Demand for Certainty</h3>
+        <p><strong>Co-chairs:</strong> A finance/economics academician + an appointed actuary.</p>
+        <p><strong>Guiding question:</strong> What do subscribers actually net after costs, and how should fees, guarantees and minimum-return features be designed?</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-container">
+      <div class="section-heading"><h2>Proposed Speakers, Panellists and Co-chairs</h2><span></span><p>Names and roles below are reproduced from the symposium proposal; please reconfirm participation and titles before publication.</p></div>
+      <div class="speaker-block">
+        <h3>Welcome and Keynote</h3>
+        <ul>
+          <li><strong>Welcome and framing:</strong> Prof. S. V. D. Nageswara Rao, Head – MOCCM, IIT Bombay.</li>
+          <li><strong>Keynote:</strong> Mr. Sivasubramanian Ramann, Chairperson – PFRDA.</li>
+        </ul>
+        <h3>CEO Panel: “Building a Pension Society: Coverage, Capital and Trust”</h3>
+        <p><strong>Moderator:</strong> Prof. Dipak Gupta, co-PIC – MOCCM.</p>
+        <ul>
+          <li>Mr. Balram Bhagat, former CEO and WTD – UTI Pension Fund.</li>
+          <li>Mr. Ramesh Krishnamurthi, IRS, Central Provident Fund Commissioner and CEO – EPFO.</li>
+          <li>Mr. Supratim Bandyopadhyay, former Chairman – PFRDA.</li>
+          <li>Mr. Sriram Iyer, MD &amp; CEO – HDFC Pension Fund Management.</li>
+          <li>Ms. Suparna Tandon, CEO – NPS Trust.</li>
+        </ul>
+        <h3>Research Session</h3>
+        <p><strong>Chair and discussant:</strong> Prof. Ashish Singh / Prof. Puja Padhi.</p>
+        <h3>Panel: “From Accumulation to Income: Evolution of India’s Retirement Payout System”</h3>
+        <p><strong>Moderator:</strong> Prof. Ananth Narayan.</p>
+        <ul>
+          <li>A PFRDA Whole-Time Member / senior official (regulatory view on the payout framework).</li>
+          <li>Mr. Dinesh Kumar Khara, Chairman, NPS Trust (trustee/institutional view).</li>
+          <li>Head of Annuities of a Life Insurance Company (name to be confirmed).</li>
+          <li>Mr. Kuldeep Parashar and Mr. Shivam Parashar, co-founders of Pension Box.</li>
+        </ul>
+        <h3>Research Agenda Lab Co-chairs</h3>
+        <ul>
+          <li><strong>FGD 1:</strong> Prof. S. V. D. Nageswara Rao (Head – MOCCM) + CIO of a pension fund.</li>
+          <li><strong>FGD 2:</strong> Prof. Sarthak Gaurav (Associate Professor – SJMSOM) + Mr. Kuldeep Parashar and Mr. Shivam Parashar, co-founders of Pension Box.</li>
+          <li><strong>FGD 3:</strong> Dr. Renuka Sane (household-finance and pensions economist) + appointed actuary of a life insurance company (name to be confirmed).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="registration-section" id="registration">
+    <div class="section-container">
+      <div class="section-heading"><h2>Symposium Registration</h2><span></span></div>
+      <p class="registration-intro">Please complete the form below to register your interest in attending “From Savings to Security: Rethinking India’s Pension System” on 15 January 2027.</p>
+
+      <form class="registration-form" id="symposiumRegistrationForm" action="/symposium-registration.php" method="POST" accept-charset="UTF-8">
+        <input type="hidden" name="event" value="From Savings to Security: Rethinking India's Pension System">
+        <input type="text" name="website" value="" tabindex="-1" autocomplete="off"
+               aria-hidden="true"
+               style="position:absolute;left:-10000px;width:1px;height:1px;">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="fullName">Name <span class="required">*</span></label>
+            <input id="fullName" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address <span class="required">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone number <span class="required">*</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="form-field">
+            <label for="organisation">Work organisation <span class="required">*</span></label>
+            <input id="organisation" name="organisation" type="text" autocomplete="organization" required>
+          </div>
+          <div class="form-field full">
+            <label for="designation">Designation</label>
+            <input id="designation" name="designation" type="text" autocomplete="organization-title">
+          </div>
+        </div>
+        <button class="submit-button" id="submitButton" type="submit">Submit Registration</button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        <p class="form-help">Fields marked with * are mandatory. Your details should be used only for symposium registration and related communication.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="conference-footer">
+    <h3>From Savings to Security</h3>
+    <a href="index.html#upcoming-events" class="back-link">← Back to Upcoming Events</a>
+  </footer>
+
+  <script>
+    // The server-side handler redirects back here with a status query parameter.
+    document.addEventListener("DOMContentLoaded", function () {
+      const params = new URLSearchParams(window.location.search);
+      const formStatus = document.getElementById("formStatus");
+      if (!formStatus) return;
+
+      if (params.get("registered") === "1") {
+        formStatus.className = "form-status success";
+        formStatus.textContent =
+          "Thank you for registering! Your submission has been received. We look forward to welcoming you to the symposium.";
+      } else if (params.get("error") === "1") {
+        formStatus.className = "form-status error";
+        formStatus.textContent =
+          "We could not process your registration. Please check the required fields and try again.";
+      } else if (params.get("error") === "2") {
+        formStatus.className = "form-status error";
+        formStatus.textContent =
+          "Your registration could not be saved. Please try again later or contact the event organisers.";
+      }
+
+      if (["1", "2"].includes(params.get("error")) ||
+          params.get("registered") === "1") {
+        window.history.replaceState({}, document.title, window.location.pathname + "#registration");
+      }
+    });
+  </script>
+</body>
+</html>
